@@ -14,7 +14,7 @@ O dimensionamento inicial prevê **dez centrais inteligentes** para cinco projet
 
 ## Estado do projeto
 
-Fase documental de scaffolding e contextualização do produto. Consulte o [histórico de execuções](docs/run_log.md) para o status de cada GATE. O próximo passo técnico, mediante autorização, é o **GATE-002**, recuperação e auditoria da BOM V4 para elaboração da BOM V5.
+O **GATE-002D** concluiu a padronização conceitual das centrais e registrou a [BOM V5 REV1 candidata](hardware/bom/BOM_V5_REV1.md). O próximo passo técnico, mediante autorização, é o **GATE-003**, arquitetura elétrica e dimensionamento. [Histórico](docs/run_log.md)
 
 ## Estrutura
 
@@ -23,6 +23,7 @@ Fase documental de scaffolding e contextualização do produto. Consulte o [hist
 | [AGENTS.md](AGENTS.md) | Regras permanentes e fluxo de trabalho. |
 | [docs/](docs/) | Contexto, questões, decisões e histórico. |
 | [specs/](specs/) | Processo e futuras especificações técnicas. |
+| [hardware/](hardware/README.md) | BOM, arquitetura e análises eletrônicas e mecânicas. |
 | [src/](src/) | Área reservada para código-fonte aprovado. |
 | [data/](data/) | Dados do projeto quando definidos. |
 | [outputs/](outputs/) | Artefatos de execução. |

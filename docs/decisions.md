@@ -203,12 +203,12 @@ Cada ADR registra a data de lançamento no repositório, a fonte de aprovação 
 
 - **Data** — 2026-12-11.
 - **Contexto** — A arquitetura precisa atender cinco perfis com potencial de reutilização.
-- **Alternativas consideradas** — Central padronizada com periféricos específicos. A avaliação comparativa permanece pendente.
-- **Decisão** — Propor arquitetura de hardware padronizada com periféricos específicos por projeto.
-- **Justificativa** — Avaliar ganhos de montagem, manutenção e custo.
+- **Alternativas consideradas** — Central completa, central mínima e central híbrida na auditoria 002B.
+- **Decisão** — Adotar conceitualmente a arquitetura híbrida C, com central padronizada e periféricos específicos por projeto.
+- **Justificativa** — Padronizar a central, limitar duplicação de componentes e facilitar montagem e manutenção.
 - **Consequências** — A viabilidade elétrica e o grau de compartilhamento do circuito dependem de revisão técnica.
-- **Status** — `PROPOSED`.
-- **Evidência de aprovação** — Pendente. Proposta registrada pelo gestor no Scaffolding Universal V3, versão 1.0, seção 9.
+- **Status** — `ACCEPTED` em conceito.
+- **Evidência de aprovação** — Diretriz D01, seção 4 da instrução do gestor de GATE-002D. Histórico: `PROPOSED` no Scaffolding Universal V3, versão 1.0, seção 9.
 
 ## ADR-017
 
@@ -274,3 +274,146 @@ Cada ADR registra a data de lançamento no repositório, a fonte de aprovação 
 - **Consequências** — Implementação, retenção, tempos de escrita, sincronização, perda de dados e comportamento físico continuam pendentes.
 - **Status** — `ACCEPTED` no escopo de planejamento.
 - **Evidência de aprovação** — [Arquitetura de armazenamento aprovada, linhas 115–127](https://github.com/DungeonCodes/plano_ti_pedagogico_2027/blob/7745bf006f0a71aef5005f5f66cedabb0493d7c1/docs/rascunhos/1_medio/2027/central_inteligente_esp32/ARQUITETURA_FIRMWARE.md#L115-L127).
+
+## ADR-022
+
+### Padronizar gabinete Steck de tampa transparente
+
+- **Data** — 2026-12-11.
+- **Contexto** — Padronização das centrais e revisão documental da BOM V5.
+- **Alternativas consideradas** — Reutilizar Schuhmacher ou Patola.
+- **Decisão** — Usar o Steck referência comercial 1399780, dimensão externa de trabalho 234 × 174 × 90 mm.
+- **Justificativa** — Facilita inspeção e padroniza o invólucro.
+- **Consequências** — Dimensões internas, junções, recortes e ensaios continuam condicionais.
+- **Status** — `ACCEPTED` em conceito.
+- **Evidência de aprovação** — Diretriz D02, seção 4 da instrução do gestor de GATE-002D. [Relatório](../outputs/GATE-002D/RELATORIO_PADRONIZACAO_V5.md)
+
+## ADR-023
+
+### Usar expansão ESP32-S3 nas dez centrais
+
+- **Data** — 2026-12-11.
+- **Contexto** — Padronização das centrais e revisão documental da BOM V5.
+- **Alternativas consideradas** — Bornes de placa auxiliar ou chicote com headers.
+- **Decisão** — Prever uma placa de expansão por central, V5-ESP-EXP.
+- **Justificativa** — Facilita identificação de pinos, manutenção e repetição da montagem.
+- **Consequências** — SKU, capacidade dos bornes, pinout físico e compatibilidade com a DevKit em Q-043.
+- **Status** — `ACCEPTED` em conceito.
+- **Evidência de aprovação** — Diretriz D03, seção 4 da instrução do gestor de GATE-002D. [Relatório](../outputs/GATE-002D/RELATORIO_PADRONIZACAO_V5.md)
+
+## ADR-024
+
+### Dimensionar com fonte externa 5 V DC / 3 A
+
+- **Data** — 2026-12-11.
+- **Contexto** — Padronização das centrais e revisão documental da BOM V5.
+- **Alternativas consideradas** — SKU econômico 3509 e Mean Well GST18A05-P1J.
+- **Decisão** — Usar 5 V / 3 A externos como referência de dimensionamento em cada central.
+- **Justificativa** — Separa a potência principal da regulação lógica e uniformiza a entrada.
+- **Consequências** — Qualificar a fonte no piloto. Ramo separado de 12 V do P01 permanece.
+- **Status** — `ACCEPTED` em conceito.
+- **Evidência de aprovação** — Diretriz D04, seção 4 da instrução do gestor de GATE-002D. [Relatório](../outputs/GATE-002D/RELATORIO_PADRONIZACAO_V5.md)
+
+## ADR-025
+
+### Distribuir alimentação interna em paralelo
+
+- **Data** — 2026-12-11.
+- **Contexto** — Padronização das centrais e revisão documental da BOM V5.
+- **Alternativas consideradas** — Cascatear cargas pelo regulador da DevKit.
+- **Decisão** — Distribuir +5 V e GND em nós separados, vermelho e preto, com ramais identificados.
+- **Justificativa** — Permite analisar corrente, falha e manutenção por ramo.
+- **Consequências** — Bitolas, configuração de referência comum e necessidade de 3,3 V dedicado pendentes.
+- **Status** — `ACCEPTED` em conceito.
+- **Evidência de aprovação** — Diretriz D05, seção 4 da instrução do gestor de GATE-002D. [Relatório](../outputs/GATE-002D/RELATORIO_PADRONIZACAO_V5.md)
+
+## ADR-026
+
+### Instalar conector P4 fêmea de painel
+
+- **Data** — 2026-12-11.
+- **Contexto** — Padronização das centrais e revisão documental da BOM V5.
+- **Alternativas consideradas** — Adaptador P4 solto de bancada.
+- **Decisão** — Fixar P4 fêmea por porca, referência 5,5 × 2,1 mm e pelo menos 3 A DC documentados para o conjunto.
+- **Justificativa** — Usa a fonte com cabo preservado e retém mecanicamente a entrada.
+- **Consequências** — Verificar plugue, polaridade, terminais protegidos, recorte e vedação.
+- **Status** — `ACCEPTED` em conceito.
+- **Evidência de aprovação** — Diretriz D06, seção 4 da instrução do gestor de GATE-002D. [Relatório](../outputs/GATE-002D/RELATORIO_PADRONIZACAO_V5.md)
+
+## ADR-027
+
+### Instalar interruptor geral físico DC
+
+- **Data** — 2026-12-11.
+- **Contexto** — Padronização das centrais e revisão documental da BOM V5.
+- **Alternativas consideradas** — Desenergizar removendo o plugue.
+- **Decisão** — Prever seccionamento geral por interruptor físico, preferencialmente de painel.
+- **Justificativa** — Facilita operação e manutenção independentemente dos botões funcionais.
+- **Consequências** — Capacidade DC, corrente de partida, recorte, proteção e vedação pendentes.
+- **Status** — `ACCEPTED` em conceito.
+- **Evidência de aprovação** — Diretriz D07, seção 4 da instrução do gestor de GATE-002D. [Relatório](../outputs/GATE-002D/RELATORIO_PADRONIZACAO_V5.md)
+
+## ADR-028
+
+### Exigir proteção elétrica interna
+
+- **Data** — 2026-12-11.
+- **Contexto** — Padronização das centrais e revisão documental da BOM V5.
+- **Alternativas consideradas** — Proteção V4, fusível, PPTC, MOSFET ou eFuse.
+- **Decisão** — Exigir proteção contra inversão, sobrecorrente e curto, desacoplamento e transientes quando necessários.
+- **Justificativa** — Coordena a energia, a manutenção e a proteção dos ramais.
+- **Consequências** — Circuito, componentes e posição relativa ao interruptor serão dimensionados em GATE-003.
+- **Status** — `ACCEPTED` em conceito.
+- **Evidência de aprovação** — Diretriz D08, seção 4 da instrução do gestor de GATE-002D. [Relatório](../outputs/GATE-002D/RELATORIO_PADRONIZACAO_V5.md)
+
+## ADR-029
+
+### Adotar AHT20 para temperatura e umidade do P02
+
+- **Data** — 2026-12-11.
+- **Contexto** — Padronização das centrais e revisão documental da BOM V5.
+- **Alternativas consideradas** — SHT30 como contingência.
+- **Decisão** — Usar AHT20 para medir o ar das salas. Manter BH1750 e a diretriz sem captação de áudio.
+- **Justificativa** — A seleção corresponde às condições de uso interno.
+- **Consequências** — Modelo do módulo, posição externa, cabo e pull-ups devem ser validados.
+- **Status** — `ACCEPTED` em conceito.
+- **Evidência de aprovação** — Diretriz D09, seção 4 da instrução do gestor de GATE-002D. [Relatório](../outputs/GATE-002D/RELATORIO_PADRONIZACAO_V5.md)
+
+## ADR-030
+
+### Priorizar PCA9685 para a indicação RGB do P03
+
+- **Data** — 2026-12-11.
+- **Contexto** — Padronização das centrais e revisão documental da BOM V5.
+- **Alternativas consideradas** — LEDs endereçáveis como contingência.
+- **Decisão** — PCA9685 é o candidato principal para os 15 canais RGB de cinco lixeiras, um módulo por equipe P03.
+- **Justificativa** — Libera saídas da DevKit e mantém indicação individual.
+- **Consequências** — Driver, corrente, cabos e falha segura pendentes. Captura de Echo segue via independente.
+- **Status** — `ACCEPTED` em conceito.
+- **Evidência de aprovação** — Diretriz D10, seção 4 da instrução do gestor de GATE-002D. [Relatório](../outputs/GATE-002D/RELATORIO_PADRONIZACAO_V5.md)
+
+## ADR-031
+
+### Padronizar montagem com ESP32 removível
+
+- **Data** — 2026-12-11.
+- **Contexto** — Padronização das centrais e revisão documental da BOM V5.
+- **Alternativas consideradas** — Soldagem da DevKit e protoboard permanente.
+- **Decisão** — Projetar montagem comum que permita retirar e substituir ESP32 e acessar as conexões.
+- **Justificativa** — Reduz retrabalho e facilita manutenção.
+- **Consequências** — Fixação, folgas, acesso USB, chicotes e placa auxiliar condicionados ao gabarito.
+- **Status** — `ACCEPTED` em conceito.
+- **Evidência de aprovação** — Diretriz D11, seção 4 da instrução do gestor de GATE-002D. [Relatório](../outputs/GATE-002D/RELATORIO_PADRONIZACAO_V5.md)
+
+## ADR-032
+
+### Exigir passagem e vedação mecânica de cabos
+
+- **Data** — 2026-12-11.
+- **Contexto** — Padronização das centrais e revisão documental da BOM V5.
+- **Alternativas consideradas** — Prensa-cabos, membranas, passagem múltipla e divisível.
+- **Decisão** — Adotar passagem mecânica com retenção, sem colas, silicone ou adesivo. Avaliar prensa-cabos IP68 como primeira opção técnica.
+- **Justificativa** — Protege a capa, organiza os ramais e permite substituição.
+- **Consequências** — Identificar diâmetros, conectores, tampões, furação e o grau do conjunto por perfil.
+- **Status** — `ACCEPTED` em conceito.
+- **Evidência de aprovação** — Diretriz D12, seção 4 da instrução do gestor de GATE-002D. [Relatório](../outputs/GATE-002D/RELATORIO_PADRONIZACAO_V5.md)

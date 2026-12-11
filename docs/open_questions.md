@@ -526,3 +526,91 @@ Definir reaproveitamento do piloto e os itens de bancada a adquirir.
 - **Decisão relacionada** — [ADR-014](decisions.md#adr-014), ainda proposta.
 
 A [lista de pendências V5](../hardware/bom/PENDENCIAS_SELECAO_V5.md) registra bloqueios de seleção e verificação física. As questões históricas conservam seus estados.
+
+## Pendências da padronização REV1
+
+A aprovação do conceito resolve a direção geral de Q-037. A implantação, as interfaces e os modelos comerciais continuam em aberto. O gabinete de referência acata o conceito de Q-015 e seu gabarito permanece pendente. Q-009 mantém a seleção do módulo e integração após a escolha do AHT20. Nenhuma questão foi encerrada nesta etapa.
+
+## Q-043
+
+Identificar modelo exato da expansão e compatibilidade da DevKit N16R8.
+
+- **Categoria** — Placa de expansão e interface.
+- **Motivação** — Resolver o dimensionamento de aplicação antes de liberar aquisição.
+- **Impacto** — Capacidade de bornes, trilhas, fixação, USB, pinagem e revisão condicionam a montagem.
+- **Prioridade** — Alta.
+- **Dependências** — Q-002, Q-018 e Q-038.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — [ADR-023](decisions.md#adr-023).
+
+## Q-044
+
+Qualificar fonte final, P4, interruptor DC e orçamento por ramo.
+
+- **Categoria** — Alimentação e proteção.
+- **Motivação** — Resolver o dimensionamento de aplicação antes de liberar aquisição.
+- **Impacto** — Pico, limite, backfeed USB, inversão, curto, regulação, bitolas e condutores.
+- **Prioridade** — Alta.
+- **Dependências** — Q-006, Q-017, Q-034, Q-036 e Q-043.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — [ADR-024](decisions.md#adr-024).
+
+## Q-045
+
+Confirmar o gabarito Steck e escolher furação por perfil ou universal.
+
+- **Categoria** — Montagem.
+- **Motivação** — Resolver o dimensionamento de aplicação antes de liberar aquisição.
+- **Impacto** — Dimensões internas, espessura, posições, curvas e contraporca precisam de medidas.
+- **Prioridade** — Alta.
+- **Dependências** — Q-015, Q-016 e Q-043.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — [ADR-031](decisions.md#adr-031).
+
+## Q-046
+
+Medir cabos e terminações para dimensionar prensa-cabos, tampões e conectores removíveis.
+
+- **Categoria** — Passagem e interfaces.
+- **Motivação** — Resolver o dimensionamento de aplicação antes de liberar aquisição.
+- **Impacto** — Diferencia M/PG, contagem por perfil, alcance de inserto e proteção da capa.
+- **Prioridade** — Alta.
+- **Dependências** — Q-011, Q-041 e Q-045.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — [ADR-032](decisions.md#adr-032).
+
+## Q-047
+
+Definir a exposição e os critérios de ensaio de vedação, temperatura e tração.
+
+- **Categoria** — Proteção ambiental.
+- **Motivação** — Resolver o dimensionamento de aplicação antes de liberar aquisição.
+- **Impacto** — Grau de proteção do gabinete modificado, condições de uso e manutenção ficam dependentes de evidência.
+- **Prioridade** — Alta.
+- **Dependências** — Q-029, Q-045 e Q-046.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — [ADR-032](decisions.md#adr-032).
+
+## Q-048
+
+Qualificar PCA9685, acionamento RGB e ultrassônicos cabeados.
+
+- **Categoria** — P03 e drivers.
+- **Motivação** — Resolver o dimensionamento de aplicação antes de liberar aquisição.
+- **Impacto** — Eco, drivers, ruído, alimentação, cabo combinado ou segregado e geometria da lixeira ainda exigem ensaio.
+- **Prioridade** — Alta.
+- **Dependências** — Q-010, Q-011, Q-041, Q-044 e Q-046.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — [ADR-030](decisions.md#adr-030).
+
+## Q-049
+
+Selecionar módulo AHT20 e validar montagem externa e I²C.
+
+- **Categoria** — Sensor P02.
+- **Motivação** — Resolver o dimensionamento de aplicação antes de liberar aquisição.
+- **Impacto** — Posição, erro térmico, proteção, pull-ups, endereços e comprimento de cabo.
+- **Prioridade** — Média.
+- **Dependências** — Q-009, Q-043 e Q-046.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — [ADR-029](decisions.md#adr-029).

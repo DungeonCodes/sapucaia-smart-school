@@ -120,3 +120,19 @@ Os horários usam o fuso America/Sao_Paulo (UTC−03:00). Os resultados dos GATE
 - **Status** — `PASS` documental. [Relatório da BOM candidata](../outputs/GATE-002C/RELATORIO_BOM_V5_CANDIDATA.md)
 - **Pendências** — Q-041 e Q-042 abertas. Proteção de entrada, drive de P01, P03 e condições físicas do piloto permanecem pendentes. Nenhuma questão anterior encerrada.
 - **Próxima ação recomendada** — GATE-002D, revisão e aprovação documental pelo responsável, mediante autorização.
+
+## RUN-006 — GATE-002D
+
+- **Data e horário** — 11/12/2026, precheck às 15:50:26, America/Sao_Paulo (UTC−03:00). Revisão e validações documentais na mesma sessão.
+- **Agente** — Codex, execução individual.
+- **Modelo** — MODELO NÃO VERIFICADO.
+- **Pré-requisitos e objetivo** — GATE-002C PASS documental, autorização do gestor e 12 diretrizes conceituais. Padronizar dez centrais, interfaces, energia, montagem e vedação mecânica e preparar a BOM candidata REV1.
+- **Arquivos consultados** — AGENTS.md, contexto, ADRs, questões, histórico, SPEC-001, requisitos central e P01–P05, BOM V5 candidata CSV e Markdown, cotações anteriores, cenários e pendências, componentes ausentes, análises de central, alimentação, montagem, GPIO, corrente e relatório 002C. Consultas comerciais e técnicas de 11/12/2026 registradas no CSV de cotações e análises.
+- **Arquivos criados** — 21 arquivos identificados no [índice de hardware](../hardware/README.md) e no [relatório](../outputs/GATE-002D/RELATORIO_PADRONIZACAO_V5.md): cinco de BOM, nove de análise, seis de arquitetura e um de evidência.
+- **Arquivos modificados** — README.md, docs/README.md, docs/master_context.md, docs/decisions.md, docs/open_questions.md, docs/run_log.md, specs/SPEC-001-auditoria-bom.md, hardware/README.md, hardware/bom/README.md e hardware/analysis/README.md.
+- **Verificações** — Reabertura de arquivos rastreados e não rastreados. 80 IDs da REV1, 72 IDs anteriores preservados, 99 registros de cotação (72 da base e 27 reconsultas ou referências), 16 linhas da matriz, 32 ADRs e 49 questões sem duplicidade. Confrontados quantitativos, custos em centavos, CSV e Markdown, links locais, renderização estrutural dos três SVG como XML e padrões de credenciais. Nove SHA-256 de versões anteriores conferidos. Git de leitura em ambos os repositórios, incluindo `status --short`, `diff --stat` e `diff --check`.
+- **Resultado** — ADR-016 atualizado, ADR-022 a ADR-032 incluídos e Q-043 a Q-049 abertas. Subtotais A R$ 378,37, B R$ 1.080,77, C R$ 5.150,10 e D R$ 6.498,81 conhecidos. D sem ferramentas R$ 5.370,59. A hipótese contábil usa 30 passagens nas centrais e três reservas. O P03 preserva as entradas dos abrigos separadas da central.
+- **Estado Git** — Destino em main, HEAD `d71d5b7c4be59d53cd58a0cb8044624c044f8936`, inicialmente limpo e ao fim com as 31 alterações documentais da execução. Origem em main, HEAD `a9016f62af6b2d70dcfb32bd291d30b1ce852af8`, limpa no precheck e na verificação final. Nenhum commit ou push executado.
+- **Limitações** — Preços sem frete, quantidades de estoque não asseguradas, ausência de BRL em ofertas críticas, faixa de aperto divergente entre fontes e montagem sem medidas físicas. Sem ensaios de carga, encaixe, tração ou vedação. Grau do conjunto em aberto. Compra, obra física, implementação e homologação ficaram fora do escopo.
+- **Status** — `PASS` documental. REV1 candidata, aprovada em conceito e pendente de engenharia elétrica.
+- **Próxima ação recomendada** — GATE-003, arquitetura elétrica e dimensionamento, mediante autorização. Prever BOM executiva do piloto no GATE-004A e compra do lote após homologação do piloto.

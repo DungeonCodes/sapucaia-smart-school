@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 460" role="img" aria-labelledby="title">
+  <title id="title">Gabinete Steck · disposição preliminar</title>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#44647b"/></marker></defs>
+  <style>text{font:14px sans-serif;fill:#19344a}.subtitle{font:bold 17px sans-serif}.frame{fill:#f6f9fb;stroke:#9ab0bf;stroke-width:2}.node{fill:#e4f3f1;stroke:#30766e}.power{fill:#fff0d9;stroke:#a16a24}.out{fill:#e9eff8;stroke:#567391}.flow{fill:none;stroke:#44647b;stroke-width:2;marker-end:url(#arrow)}</style>
+  <text class="subtitle" x="24" y="32">Gabinete Steck · disposição preliminar</text>
+  <text x="24" y="55">CONCEITUAL — NÃO HOMOLOGADO · sem escala</text>
+  <rect class="frame" x="25" y="76" width="810" height="302" rx="12"/>
+  <text class="subtitle" x="46" y="107">Tampa transparente: visada do display</text>
+  <g><rect class="node" x="52" y="127" width="197" height="44" rx="7"/><text x="150.5" y="154" text-anchor="middle">Display TFT / microSD</text></g>
+  <g><rect class="node" x="272" y="127" width="299" height="44" rx="7"/><text x="421.5" y="154" text-anchor="middle">Placa de expansão + ESP32 removível</text></g>
+  <g><rect class="node" x="591" y="127" width="213" height="44" rx="7"/><text x="697.5" y="154" text-anchor="middle">RTC / placa auxiliar</text></g>
+  <g><rect class="power" x="52" y="195" width="197" height="44" rx="7"/><text x="150.5" y="222" text-anchor="middle">P4 / interruptor / botões</text></g>
+  <g><rect class="power" x="272" y="195" width="299" height="44" rx="7"/><text x="421.5" y="222" text-anchor="middle">Proteção e barramentos</text></g>
+  <g><rect class="node" x="591" y="195" width="213" height="44" rx="7"/><text x="697.5" y="222" text-anchor="middle">Acesso USB / manutenção</text></g>
+  <g><rect class="node" x="52" y="267" width="752" height="44" rx="7"/><text x="428" y="294" text-anchor="middle">Zona de curvas, chicotes e conectores internos</text></g>
+  <g><rect class="out" x="52" y="329" width="752" height="33" rx="7"/><text x="428" y="350.5" text-anchor="middle">Face inferior: prensa-cabos e tampões conforme perfil</text></g>
+  <path d="M441 362 L441 404" class="flow"/>
+  <g><rect class="out" x="215" y="409" width="455" height="33" rx="7"/><text x="442.5" y="430.5" text-anchor="middle">Ramais externos P01 a P05 · separação de energia e sinais</text></g>
+</svg>

@@ -55,9 +55,11 @@ A origem é o projeto CENTRAL em `C:\Users\tisap\Documents\GitHub\plano_ti_pedag
 
 As divergências mais relevantes envolvem captação de áudio no P02, leitor SD integrado, corrente da válvula, alternativas do sensor P03, caixa de referência e proteção A19. Consulte o [relatório](../outputs/GATE-002A/RELATORIO_RECUPERACAO.md#divergências) e as [questões](open_questions.md). A recuperação encerrou [Q-001](open_questions.md#q-001).
 
-## Arquitetura inicial proposta
+## Arquitetura de referência
 
-**PROPOSTO.** Usar uma central de hardware padronizada com periféricos específicos por projeto, um firmware modular compartilhado com perfis P01 a P05 e um aplicativo compartilhado com interface adaptada ao perfil ativo. Separar drivers de sensores, drivers de atuadores, regras de automação, gerenciamento de configurações, comunicação, interface local, registro de dados, diagnóstico e segurança operacional.
+**APROVADA EM CONCEITO.** Arquitetura híbrida com dez centrais padronizadas e periféricos por projeto. A REV1 inclui gabinete Steck transparente, expansão com ESP32 removível, fonte externa de referência 5 V / 3 A, P4 de painel, interruptor DC, proteção interna, distribuição paralela e passagem mecânica de cabos. AHT20 é a diretriz para P02 e PCA9685 é o candidato principal para sinalização P03. A engenharia elétrica, os SKUs, o gabarito e a vedação global seguem pendentes. [ADRs](decisions.md#adr-016) · [Arquitetura](../hardware/architecture/README.md) · [BOM REV1](../hardware/bom/BOM_V5_REV1.md)
+
+**PROPOSTO.** Usar firmware modular compartilhado com perfis P01 a P05 e aplicativo compartilhado com interface adaptada ao perfil ativo. Separar drivers, automação, configuração, comunicação, interface local, registro, diagnóstico e segurança.
 
 É desejável preservar a operação essencial da central sem conexão permanente com o aplicativo. A viabilidade da arquitetura e o grau de compartilhamento dos circuitos serão avaliados por perfil. Consulte as propostas do [registro de decisões](decisions.md#adr-012).
 
@@ -94,8 +96,10 @@ Avaliar compatibilidade com Chromebooks, infraestrutura escolar, segurança, fac
 | GATE-000 | Scaffolding e governança do repositório. |
 | GATE-001 | Contextualização técnica inicial. |
 | GATE-002 | Recuperação, auditoria e revisão da BOM V4. Entregável pretendido é a BOM V5 revisada para análise e aprovação. |
+| GATE-002D | Registro das decisões conceituais e padronização da REV1. |
 | GATE-003 | Arquitetura elétrica e dimensionamento. |
 | GATE-004 | Pinagem, esquemas eletrônicos e conectores. |
+| GATE-004A | BOM executiva para aquisição do piloto. |
 | GATE-005 | Seleção da stack tecnológica. |
 | GATE-006 | Desenvolvimento do firmware base. |
 | GATE-007 | Protocolo de comunicação entre a central e o aplicativo. |
@@ -103,9 +107,9 @@ Avaliar compatibilidade com Chromebooks, infraestrutura escolar, segurança, fac
 | GATE-009 | Implementação dos perfis P01 a P05. |
 | GATE-010 | Montagem e testes da central piloto. |
 | GATE-011 | Homologação física dos cinco projetos. |
-| GATE-012 | Montagem e validação das dez centrais. |
+| GATE-012 | Produção e validação das dez centrais após homologação do piloto. |
 
-A ordem pode ser revista por decisão documentada. Quando necessário, a prototipagem física poderá ser antecipada com autorização específica para validar premissas elétricas antes de investimentos maiores. **GATE-002A, GATE-002B e GATE-002C estão `PASS` documental.** O **GATE-002D**, revisão pelo responsável, é a próxima etapa autorizável e permanece `NOT_STARTED`. Consulte a [SPEC-001 em DRAFT](../specs/SPEC-001-auditoria-bom.md) e o [histórico](run_log.md).
+A ordem pode ser revista por decisão documentada. A prototipagem física requer autorização específica. **GATE-002A a GATE-002D estão `PASS` documental.** A próxima etapa autorizável é **GATE-003**, ainda `NOT_STARTED`. A REV1 permanece candidata e a compra do lote depende do piloto homologado. [SPEC-001](../specs/SPEC-001-auditoria-bom.md) · [Relatório 002D](../outputs/GATE-002D/RELATORIO_PADRONIZACAO_V5.md)
 
 ### Parecer eletrônico do GATE-002B
 

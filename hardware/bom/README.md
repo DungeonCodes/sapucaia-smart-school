@@ -15,3 +15,10 @@ O CSV usa UTF-8 e delimitador ponto e vírgula. Preços em reais usam vírgula d
 | INCOMPLETO | Linha cujo preço original ainda estava a cotar. |
 
 As categorias da consolidação agrupam por finalidade. O bloco A de origem reúne a central comum e suas peças de alimentação, proteção e montagem. Periféricos ficam com seus perfis, mesmo quando são proteção ou montagem. Sobressalentes e ferramentas continuam em escopos separados. Veja [critérios e limitações](../../outputs/GATE-002A/RELATORIO_RECUPERACAO.md).
+
+## Revisão 1
+
+- [BOM V5 REV1 CSV](BOM_V5_REV1.csv) e [Markdown](BOM_V5_REV1.md).
+- [Alterações em relação à candidata](CHANGELOG_BOM_V5_REV1.md).
+- [Cotações REV1](COTACOES_V5_REV1.csv) e [cenários A a D](CENARIOS_AQUISICAO_V5_REV1.md).
+- [V5 candidata preservada](BOM_V5_CANDIDATA.md).

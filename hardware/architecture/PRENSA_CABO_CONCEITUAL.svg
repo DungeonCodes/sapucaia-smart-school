@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" role="img" aria-labelledby="title">
+  <title id="title">Prensa-cabo · corte conceitual</title>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#44647b"/></marker></defs>
+  <style>text{font:14px sans-serif;fill:#19344a}.subtitle{font:bold 17px sans-serif}.frame{fill:#f6f9fb;stroke:#9ab0bf;stroke-width:2}.node{fill:#e4f3f1;stroke:#30766e}.power{fill:#fff0d9;stroke:#a16a24}.out{fill:#e9eff8;stroke:#567391}.flow{fill:none;stroke:#44647b;stroke-width:2;marker-end:url(#arrow)}</style>
+  <text class="subtitle" x="24" y="32">Prensa-cabo · corte conceitual</text>
+  <text x="24" y="55">CONCEITUAL — NÃO HOMOLOGADO · sem escala</text>
+  <path class="frame" d="M40 145H858V200H40Z"/><path d="M35 173H865" stroke="#285372" stroke-width="12"/><path d="M212 128H586V153H212ZM212 193H586V218H212Z" fill="#a1b4be" stroke="#517082"/><path d="M370 148L425 157V190L370 197Z" fill="#83bfb0"/><path d="M540 122H550V224H540Z" fill="#409987"/><path d="M552 88H575V258H552Z" fill="#f3d19f" stroke="#a16a24"/><path d="M575 130H612V157H575ZM575 190H612V218H575Z" fill="#a1b4be" stroke="#517082"/>
+  <text class="subtitle" x="105" y="91">Porca de compressão</text>
+  <path d="M205 99 L251 132" class="flow"/>
+  <text class="subtitle" x="321" y="86">Vedação interna</text>
+  <path d="M398 93 L402 149" class="flow"/>
+  <text class="subtitle" x="642" y="111">Contraporca</text>
+  <path d="M663 117 L606 142" class="flow"/>
+  <text class="subtitle" x="55" y="246">Cabo</text>
+  <path d="M90 231 L125 175" class="flow"/>
+  <text class="subtitle" x="220" y="264">Corpo roscado</text>
+  <path d="M289 245 L310 214" class="flow"/>
+  <text class="subtitle" x="375" y="294">Anel do painel</text>
+  <path d="M456 276 L544 222" class="flow"/>
+  <text class="subtitle" x="620" y="266">Parede do gabinete</text>
+  <path d="M631 252 L567 241" class="flow"/>
+</svg>

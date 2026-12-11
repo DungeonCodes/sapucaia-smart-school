@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" role="img" aria-labelledby="title">
+  <title id="title">Central Smart School 2027 · arquitetura, energia e P03</title>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#44647b"/></marker></defs>
+  <style>text{font:14px sans-serif;fill:#19344a}.subtitle{font:bold 17px sans-serif}.frame{fill:#f6f9fb;stroke:#9ab0bf;stroke-width:2}.node{fill:#e4f3f1;stroke:#30766e}.power{fill:#fff0d9;stroke:#a16a24}.out{fill:#e9eff8;stroke:#567391}.flow{fill:none;stroke:#44647b;stroke-width:2;marker-end:url(#arrow)}</style>
+  <text class="subtitle" x="24" y="32">Central Smart School 2027 · arquitetura, energia e P03</text>
+  <text x="24" y="55">CONCEITUAL — NÃO HOMOLOGADO · sem escala</text>
+  <text class="subtitle" x="24" y="95">A · Arquitetura geral</text>
+  <path d="M190 137 L226 137" class="flow"/>
+  <path d="M420 137 L457 137" class="flow"/>
+  <path d="M672 137 L713 137" class="flow"/>
+  <g><rect class="power" x="24" y="115" width="166" height="44" rx="7"/><text x="107" y="142" text-anchor="middle">Fonte externa / P4</text></g>
+  <g><rect class="power" x="228" y="115" width="192" height="44" rx="7"/><text x="324" y="142" text-anchor="middle">Proteção + interruptor</text></g>
+  <g><rect class="node" x="460" y="115" width="212" height="44" rx="7"/><text x="566" y="142" text-anchor="middle">Expansão e ESP32 removível</text></g>
+  <g><rect class="node" x="716" y="110" width="256" height="54" rx="7"/><text x="844" y="142" text-anchor="middle">TFT / microSD / RTC / botões</text></g>
+  <path d="M565 160 L565 190" class="flow"/>
+  <g><rect class="node" x="460" y="194" width="212" height="42" rx="7"/><text x="566" y="220" text-anchor="middle">Interfaces / prensa-cabos</text></g>
+  <path d="M672 215 L713 215" class="flow"/>
+  <g><rect class="out" x="716" y="194" width="256" height="42" rx="7"/><text x="844" y="220" text-anchor="middle">Ramais externos P01 a P05</text></g>
+  <text class="subtitle" x="24" y="274">B · Distribuição em paralelo</text>
+  <g><rect class="power" x="24" y="293" width="185" height="44" rx="7"/><text x="116.5" y="320" text-anchor="middle">Barramentos 5 V / GND</text></g>
+  <path d="M209 315 L252 315" class="flow"/>
+  <g><rect class="node" x="255" y="293" width="166" height="44" rx="7"/><text x="338" y="320" text-anchor="middle">Expansão / DevKit</text></g>
+  <path d="M209 326 L463 363" class="flow"/>
+  <g><rect class="node" x="466" y="347" width="173" height="40" rx="7"/><text x="552.5" y="372" text-anchor="middle">Periféricos de 5 V</text></g>
+  <path d="M116 337 V401 H833 V389" class="flow"/>
+  <g><rect class="node" x="695" y="347" width="277" height="40" rx="7"/><text x="833.5" y="372" text-anchor="middle">Regulador 3,3 V / cargas compatíveis</text></g>
+  <g><rect class="out" x="714" y="291" width="256" height="38" rx="7"/><text x="842" y="315" text-anchor="middle">P01: ramo 12 V separado</text></g>
+  <text class="subtitle" x="24" y="420">C · PWM de P03</text>
+  <g><rect class="node" x="24" y="438" width="180" height="41" rx="7"/><text x="114" y="463.5" text-anchor="middle">ESP32 / I²C</text></g>
+  <path d="M204 459 L249 459" class="flow"/>
+  <g><rect class="node" x="252" y="438" width="191" height="41" rx="7"/><text x="347.5" y="463.5" text-anchor="middle">PCA9685: PWM</text></g>
+  <path d="M443 459 L488 459" class="flow"/>
+  <g><rect class="node" x="491" y="438" width="222" height="41" rx="7"/><text x="602" y="463.5" text-anchor="middle">RGB 1 a 5: 15 canais</text></g>
+  <g><rect class="out" x="730" y="438" width="242" height="41" rx="7"/><text x="851" y="463.5" text-anchor="middle">Echo: captura separada</text></g>
+</svg>
