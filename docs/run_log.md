@@ -59,3 +59,30 @@ Os horários usam o fuso America/Sao_Paulo (UTC−03:00). Os resultados dos GATE
 - [x] Roadmap preliminar e próxima atividade técnica registrados.
 - [x] Contexto registrado sem criar especificações de hardware nem aprovar decisões tecnológicas fora do escopo.
 - [x] Evidências registradas neste histórico.
+
+## RUN-003 — GATE-002A
+
+- **Data e horário** — 11/12/2026, precheck às 14:09:24, America/Sao_Paulo (UTC−03:00). Verificação final na mesma execução.
+- **Agente** — Codex, execução individual.
+- **Modelo** — MODELO NÃO VERIFICADO.
+- **Objetivo** — Recuperar a BOM V4 integral da CENTRAL e os requisitos técnicos da central comum e dos perfis P01 a P05.
+- **Pré-requisitos** — GATE-000 e GATE-001 em PASS, autorização explícita para 002A, raízes dos dois repositórios identificadas.
+- **Escopo autorizado** — Leitura da origem, recuperação e consolidação documental no destino. Auditoria técnica 002B, BOM V5 e aprovação 002D permanecem fora do escopo.
+- **Arquivos consultados** — `AGENTS.md`, `docs/master_context.md`, `docs/decisions.md`, `docs/open_questions.md`, `docs/run_log.md` e as fontes da CENTRAL na [proveniência](../hardware/bom/references/BOM_V4_PROVENANCE.md), incluindo a V4 Markdown e JSON, as fichas por perfil, o registro docente, o gerador de quantidades em leitura e a revisão comercial REV2.
+- **Arquivos criados** — `hardware/README.md`, `hardware/bom/README.md`, `hardware/bom/references/BOM_V4_ORIGINAL.md`, `hardware/bom/references/BOM_V4_PROVENANCE.md`, `hardware/bom/BOM_V4_CONSOLIDADA.csv`, `hardware/bom/BOM_V4_CONSOLIDADA.md`, `docs/requirements/README.md`, `docs/requirements/REQ_CENTRAL_COMUM.md`, `docs/requirements/REQ_P01_IRRIGACAO.md`, `docs/requirements/REQ_P02_CONFORTO_AMBIENTAL.md`, `docs/requirements/REQ_P03_RESIDUOS.md`, `docs/requirements/REQ_P04_ESTACAO_METEOROLOGICA.md`, `docs/requirements/REQ_P05_COMPOSTAGEM.md`, `specs/SPEC-001-auditoria-bom.md` e `outputs/GATE-002A/RELATORIO_RECUPERACAO.md`.
+- **Arquivos modificados** — `docs/master_context.md`, `docs/decisions.md`, `docs/open_questions.md` e `docs/run_log.md`.
+- **Entregáveis e resultados** — Cópia integral, 29 hashes e commits de fontes, 73 registros no CSV e no Markdown, 32 requisitos, Q-001 encerrada e divergências documentadas. A SPEC-001 permanece DRAFT. O cenário B da referência histórica soma R$ 5.348,22 sem frete, com quatro linhas a cotar.
+- **Verificações e evidências** — Comparação de bytes e SHA-256 da cópia Markdown. Conferência por ID, quantidade, metadados, preços e referências entre JSON, Markdown original, CSV e representação. Subtotais recalculados. Conferidos IDs, status, referências no histórico Git, links locais e indícios de credenciais. Os links relativos do fac-símile foram verificados com a pasta CENTRAL como base. No Git, foi usada leitura de status, HEAD, `diff --stat` e `diff --check` nos dois repositórios. Arquivos não rastreados do destino foram conferidos diretamente. Os dois estados iniciais estavam limpos. O HEAD da origem permaneceu em `a9016f62af6b2d70dcfb32bd291d30b1ce852af8` na `main`, com estado Git limpo. O destino permaneceu na `main`, HEAD `7ac16ad86de7a9ec64427fb6ed2a0cacb94d3f89`, com os arquivos desta entrega como alterações locais. Não houve operação de escrita Git.
+- **Limitações** — Recuperação documental de fontes históricas. Quantidades misturam unidades de fornecimento, conjuntos e função integrada. Quatro linhas não têm preço. Links comerciais foram preservados como registros históricos, sem consulta externa. Não houve validação elétrica, de bancada ou física.
+- **Status** — `PASS`.
+- **Pendências** — 32 questões permanecem abertas, incluindo as divergências de captação do P02, proteção A19 e identificação. As definições recuperadas de planejamento não substituem a seleção comercial, ensaios e homologação.
+- **Próxima ação recomendada** — GATE-002B, auditoria técnica dos componentes, mediante autorização.
+
+### Critérios de aceite
+
+- [x] Origem, pasta CENTRAL e V4 integral localizadas.
+- [x] Fonte original preservada e proveniência com hashes registrada.
+- [x] CSV e Markdown consistentes, com granularidade, preços históricos e quantidades preservados.
+- [x] Requisitos da central e P01 a P05, divergências, questões e SPEC-001 DRAFT documentados.
+- [x] Origem preservada, sem dados técnicos presumidos, troca de componentes, novos preços, implementações, compras, commit ou push.
+- [x] Evidências e limitações registradas neste histórico.

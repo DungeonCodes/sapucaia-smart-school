@@ -209,3 +209,68 @@ Cada ADR registra a data de lançamento no repositório, a fonte de aprovação 
 - **Consequências** — A viabilidade elétrica e o grau de compartilhamento do circuito dependem de revisão técnica.
 - **Status** — `PROPOSED`.
 - **Evidência de aprovação** — Pendente. Proposta registrada pelo gestor no Scaffolding Universal V3, versão 1.0, seção 9.
+
+## ADR-017
+
+### Registrar a distribuição planejada das dez centrais
+
+- **Data** — 2026-12-11, registro no destino da definição de origem.
+- **Contexto** — O ADR-004 registra o total inicial e o planejamento de origem especifica as equipes.
+- **Alternativas consideradas** — Uma central por equipe, uma equipe de cada perfil por turma. A escolha de outra distribuição operacional não consta no registro.
+- **Decisão** — Planejar cinco equipes em cada uma das duas turmas, com uma central por equipe. As duas centrais P03 já compõem o total de dez.
+- **Justificativa** — Cobrir os cinco temas nas duas turmas conforme aprovação docente.
+- **Consequências** — O cadastro e a atribuição efetiva continuam em Q-030.
+- **Status** — `ACCEPTED` no escopo de planejamento.
+- **Evidência de aprovação** — [Definições aprovadas por Rafael em 08/12/2026, linhas 5–7](https://github.com/DungeonCodes/plano_ti_pedagogico_2027/blob/7745bf006f0a71aef5005f5f66cedabb0493d7c1/docs/rascunhos/1_medio/2027/central_inteligente_esp32/PENDENCIAS_E_DECISOES.md#L5-L7).
+
+## ADR-018
+
+### Registrar o conjunto comum aprovado para planejamento
+
+- **Data** — 2026-12-11, registro no destino da definição de origem.
+- **Contexto** — A recuperação trouxe a configuração V4 que sustenta a referência inicial do ADR-009.
+- **Alternativas consideradas** — A V4 sucedeu as hipóteses V3 de placa em seleção, SD/RTC em avaliação e fonte de 5 V / 2 A.
+- **Decisão** — Adotar como referência aprovada de planejamento DevKit ESP32-S3 N16R8, ST7735 de 1,8 pol. com leitor integrado, cartão de 8 GB, RTC DS3231 com bateria, caixa de tampa transparente, fenolite 5 × 7 cm e fonte fechada individual de 5 V / 3 A. Definir pinagem definitiva no piloto.
+- **Justificativa** — Documentar a seleção registrada para o cenário B.
+- **Consequências** — Placa comercial, SKU de caixa e variantes físicas, elétricas e mecânicas seguem sujeitos a auditoria e homologação.
+- **Status** — `ACCEPTED` no escopo de planejamento.
+- **Evidência de aprovação** — [Definições aprovadas por Rafael em 08/12/2026, linhas 5–13](https://github.com/DungeonCodes/plano_ti_pedagogico_2027/blob/7745bf006f0a71aef5005f5f66cedabb0493d7c1/docs/rascunhos/1_medio/2027/central_inteligente_esp32/PENDENCIAS_E_DECISOES.md#L5-L13).
+
+## ADR-019
+
+### Registrar a escolha condicionada de válvula e fonte P01
+
+- **Data** — 2026-12-11, registro no destino da definição de origem.
+- **Contexto** — A V4 diferencia a carga e sua fonte de alimentação.
+- **Alternativas consideradas** — Válvula NF alimentada por fonte fechada. Outras opções não constam na aprovação do perfil.
+- **Decisão** — Usar como referência de planejamento válvula NF de 12 V DC e fonte fechada de 12 V / 2 A sujeita à confirmação da corrente da válvula.
+- **Justificativa** — Preservar o estado fechado previsto quando há perda de alimentação.
+- **Consequências** — Os 2 A descrevem a fonte. Corrente, regime e proteção da carga dependem da revisão técnica.
+- **Status** — `ACCEPTED` no escopo de planejamento.
+- **Evidência de aprovação** — [Definições aprovadas por Rafael em 08/12/2026, linhas 7–9, com tensão da válvula na ficha P01](https://github.com/DungeonCodes/plano_ti_pedagogico_2027/blob/7745bf006f0a71aef5005f5f66cedabb0493d7c1/docs/rascunhos/1_medio/2027/central_inteligente_esp32/PENDENCIAS_E_DECISOES.md#L7-L9).
+
+## ADR-020
+
+### Registrar seleções de sensores P04 e P05 para planejamento
+
+- **Data** — 2026-12-11, registro no destino da definição de origem.
+- **Contexto** — Os perfis de meteorologia e compostagem têm referências selecionadas na V4.
+- **Alternativas consideradas** — T1592 no P04, FC-37 opcional, e duas sondas no P05. O registro exclui pluviômetro comercial, boia e anemômetro da proposta vigente.
+- **Decisão** — Planejar T1592 para nível de 0 a 100% da faixa calibrada no P04 e duas sondas de temperatura por equipe no P05. Manter FC-37 opcional e umidade do composto experimental.
+- **Justificativa** — Delimitar os sensores e grandezas aprovados na origem.
+- **Consequências** — Faixa útil, variantes, durabilidade, calibração e instalação aguardam evidências. Permanecem as restrições dos ADR-007 e ADR-008.
+- **Status** — `ACCEPTED` no escopo de planejamento.
+- **Evidência de aprovação** — [Definições aprovadas por Rafael em 08/12/2026, linhas 9–11](https://github.com/DungeonCodes/plano_ti_pedagogico_2027/blob/7745bf006f0a71aef5005f5f66cedabb0493d7c1/docs/rascunhos/1_medio/2027/central_inteligente_esp32/PENDENCIAS_E_DECISOES.md#L9-L11).
+
+## ADR-021
+
+### Registrar arquitetura de armazenamento de planejamento
+
+- **Data** — 2026-12-11, registro no destino da definição de origem.
+- **Contexto** — O documento de firmware de origem registra seção de arquitetura aprovada e condições de verificação.
+- **Alternativas consideradas** — Flash interna, SDHC e RTC para funções distintas. NVS e LittleFS constam como opções de implementação.
+- **Decisão** — Usar como referência de planejamento Flash interna para configurações, SDHC de 8 GB para históricos CSV e RTC para referência temporal.
+- **Justificativa** — Preservar registro local e permitir diagnóstico sem colocar a operação segura na dependência do SD.
+- **Consequências** — Implementação, retenção, tempos de escrita, sincronização, perda de dados e comportamento físico continuam pendentes.
+- **Status** — `ACCEPTED` no escopo de planejamento.
+- **Evidência de aprovação** — [Arquitetura de armazenamento aprovada, linhas 115–127](https://github.com/DungeonCodes/plano_ti_pedagogico_2027/blob/7745bf006f0a71aef5005f5f66cedabb0493d7c1/docs/rascunhos/1_medio/2027/central_inteligente_esp32/ARQUITETURA_FIRMWARE.md#L115-L127).

@@ -11,8 +11,9 @@ Recuperar a BOM V4 integral do projeto de origem.
 - **Impacto** — Estabelece a base de rastreabilidade da BOM V5.
 - **Prioridade** — Alta.
 - **Dependências** — Acesso autorizado a `plano_ti_pedagogico_2027`.
-- **Status** — `OPEN`.
+- **Status** — `CLOSED`.
 - **Decisão relacionada** — A definir.
+- **Histórico** — Aberta no GATE-001. Encerrada em 11/12/2026 no GATE-002A após recuperação do Markdown integral e vinculação à fonte JSON, com SHA-256 e commit registrados na [proveniência](../hardware/bom/references/BOM_V4_PROVENANCE.md).
 
 ## Q-002
 
@@ -361,3 +362,53 @@ Confirmar a distribuição das dez centrais entre projetos e equipes.
 - **Dependências** — Planejamento pedagógico e confirmação do gestor.
 - **Status** — `OPEN`.
 - **Decisão relacionada** — [ADR-004](decisions.md#adr-004).
+- **Evidência em 11/12/2026** — O registro docente informa duas turmas, uma equipe por perfil em cada turma e uma central por equipe. A atribuição operacional segue pendente. [ADR-017](decisions.md#adr-017)
+
+## Q-031
+
+Documentar o escopo ambiental do P02 em conformidade com a decisão de excluir captação de áudio.
+
+- **Categoria** — P02 e privacidade.
+- **Motivação** — A V4 histórica registra INMP441 e processamento de áudio local. A instrução vigente impede captação.
+- **Impacto** — Afeta a especificação, os parâmetros e a revisão futura da BOM.
+- **Prioridade** — Alta, divergência D-001 `CRITICAL`.
+- **Dependências** — [Q-009](#q-009) e revisão do requisito do perfil.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — [ADR-005](decisions.md#adr-005).
+
+## Q-032
+
+Verificar a atribuição de corrente ao diodo da proteção A19 e documentar seu dimensionamento.
+
+- **Categoria** — Alimentação e proteção.
+- **Motivação** — A corrente atribuída ao 1N5819 na V4 diverge do valor citado pela revisão REV2 para corrente retificada média.
+- **Impacto** — Afeta a avaliação da capacidade da proteção e sua coordenação com o PPTC.
+- **Prioridade** — Alta, divergência D-010 `HIGH`.
+- **Dependências** — [Q-006](#q-006), [Q-017](#q-017), identificação de variante e documentação de origem.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — A definir.
+
+## Q-033
+
+Confirmar convenção de identificação das centrais e dos rótulos de bancada.
+
+- **Categoria** — Identificação de equipamentos.
+- **Motivação** — C04 e o protocolo usam prefixos e intervalos diferentes.
+- **Impacto** — Afeta rastreabilidade e associação segura entre equipe e central.
+- **Prioridade** — Baixa, divergência D-009 `LOW`.
+- **Dependências** — [Q-025](#q-025), [Q-030](#q-030) e requisitos de identificação.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — [ADR-017](decisions.md#adr-017).
+
+## Evidências recuperadas com questões ainda abertas
+
+| Questões | Evidência V4 e trabalho pendente |
+| --- | --- |
+| Q-002 a Q-006 | DevKit N16R8, ST7735 integrado, SDHC 8 GB, RTC com bateria e fonte 5 V / 3 A constam como referências. Rever variantes, leitores, bateria, capacidade e consumo real. |
+| Q-007 a Q-009 | Válvula NF 12 V separada da fonte 12 V / 2 A, sensor de solo capacitivo e BH1750FVI no P02. Modelos/condições aplicáveis e critérios de validação dependem da auditoria. |
+| Q-010 a Q-014 | Referências JSN-SR04T ou AJ-SR04M, cinco kits cabeados, T1592 de nível e DS18B20. Revisões, calibração, medições e implementação permanecem pendentes. |
+| Q-015 a Q-018 | Caixa Schuhmacher de referência e fenolite 5 × 7 cm recuperadas. Validar montagem, conectores, alimentação e orçamento de GPIOs por perfil. |
+| Q-019 a Q-027 | Documentos de origem descrevem BLE, autonomia, acesso e histórico. Framework, stack, implementação, compatibilidade, retenção e procedimento de atualização seguem em aberto. |
+| Q-028 a Q-030 | Custos históricos e distribuição planejada conhecidos. Orçamento disponível, homologação física e atribuição operacional dependem de confirmação. |
+
+Consulte a [classificação das divergências](../outputs/GATE-002A/RELATORIO_RECUPERACAO.md#divergências).
