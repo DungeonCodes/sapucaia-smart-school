@@ -1,0 +1,12 @@
+# Documentação
+
+| Fonte | Responsabilidade |
+| --- | --- |
+| [master_context.md](master_context.md) | Contexto e arquitetura de referência, escopo técnico e roadmap. |
+| [open_questions.md](open_questions.md) | Questões, dúvidas e decisões pendentes. |
+| [decisions.md](decisions.md) | Decisões técnicas e de projeto, com status e evidência de aprovação. |
+| [run_log.md](run_log.md) | Histórico cronológico das execuções e evidências dos GATES. |
+| [AGENTS.md](../AGENTS.md) | Fonte normativa permanente do repositório. |
+| [specs/](../specs/) | Especificações técnicas e critérios de aceite. |
+
+Registre cada informação em sua fonte canônica e use links nos documentos que dependem dela.

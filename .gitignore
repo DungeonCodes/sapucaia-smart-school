@@ -1,0 +1,29 @@
+# Segredos e credenciais locais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Arquivos temporários
+*.log
+*.tmp
+
+# Cache, dependências e saídas de compilação
+__pycache__/
+*.pyc
+node_modules/
+dist/
+build/
+.pio/
+.venv/
+venv/
+
+# Metadados do sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Revisar estas regras quando a stack tecnológica for definida.

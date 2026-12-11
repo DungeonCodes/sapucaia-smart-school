@@ -1,0 +1,363 @@
+# Questões em aberto
+
+As prioridades iniciais indicam a ordem sugerida para investigação com base no impacto técnico. Elas podem ser revistas pelo gestor. As dependências indicam insumos para responder às questões.
+
+## Q-001
+
+Recuperar a BOM V4 integral do projeto de origem.
+
+- **Categoria** — BOM.
+- **Motivação** — O handoff contém apenas uma relação parcial.
+- **Impacto** — Estabelece a base de rastreabilidade da BOM V5.
+- **Prioridade** — Alta.
+- **Dependências** — Acesso autorizado a `plano_ti_pedagogico_2027`.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — A definir.
+
+## Q-002
+
+Confirmar fabricante, modelo e variante da placa ESP32-S3 N16R8.
+
+- **Categoria** — Hardware.
+- **Motivação** — A designação de referência é insuficiente para identificar a placa.
+- **Impacto** — Determina a documentação, as interfaces e a pinagem aplicáveis.
+- **Prioridade** — Alta.
+- **Dependências** — [Q-001](#q-001) e identificação da placa.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — [ADR-009](decisions.md#adr-009).
+
+## Q-003
+
+Confirmar variante, interface e resolução do display ST7735.
+
+- **Categoria** — Interface local.
+- **Motivação** — O handoff informa a família de referência.
+- **Impacto** — Afeta integração, montagem e interface local.
+- **Prioridade** — Média.
+- **Dependências** — [Q-001](#q-001) e documentação da variante.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — A definir.
+
+## Q-004
+
+Confirmar características elétricas do módulo microSD.
+
+- **Categoria** — Armazenamento.
+- **Motivação** — Os níveis e a alimentação do módulo dependem da variante.
+- **Impacto** — Afeta integração elétrica e confiabilidade do armazenamento.
+- **Prioridade** — Alta.
+- **Dependências** — [Q-001](#q-001) e documentação do módulo.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — A definir.
+
+## Q-005
+
+Confirmar variante do módulo RTC DS3231 e compatibilidade da bateria.
+
+- **Categoria** — Relógio.
+- **Motivação** — O circuito do módulo e a bateria ainda carecem de identificação.
+- **Impacto** — Afeta alimentação de reserva e segurança.
+- **Prioridade** — Alta.
+- **Dependências** — [Q-001](#q-001) e documentação do módulo e da bateria.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — A definir.
+
+## Q-006
+
+Verificar se a fonte de 5 V / 3 A atende aos perfis de maior consumo.
+
+- **Categoria** — Alimentação.
+- **Motivação** — O orçamento de corrente por perfil está pendente.
+- **Impacto** — Afeta estabilidade e dimensionamento da alimentação.
+- **Prioridade** — Alta.
+- **Dependências** — [Q-002](#q-002), [Q-007](#q-007), [Q-011](#q-011) e orçamento de consumo dos periféricos.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — A definir.
+
+## Q-007
+
+Confirmar especificações da válvula P01.
+
+- **Categoria** — P01.
+- **Motivação** — 12 V / 2 A é uma referência pendente de confirmação.
+- **Impacto** — Afeta acionamento, alimentação e proteção.
+- **Prioridade** — Alta.
+- **Dependências** — [Q-001](#q-001) e documentação da válvula.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — A definir.
+
+## Q-008
+
+Definir os sensores de umidade do P01.
+
+- **Categoria** — P01.
+- **Motivação** — Tipo de sensor, faixa e calibração ainda estão em estudo.
+- **Impacto** — Afeta a medição e as regras de irrigação.
+- **Prioridade** — Alta.
+- **Dependências** — Requisitos pedagógicos de P01 e condições de operação.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — A definir.
+
+## Q-009
+
+Definir os sensores ambientais do P02.
+
+- **Categoria** — P02.
+- **Motivação** — Grandezas e precisão ainda precisam ser especificadas.
+- **Impacto** — Afeta os indicadores e a BOM do projeto.
+- **Prioridade** — Média.
+- **Dependências** — Requisitos de P02 e restrição de captação de áudio.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — [ADR-005](decisions.md#adr-005).
+
+## Q-010
+
+Confirmar variante do JSN-SR04T.
+
+- **Categoria** — P03.
+- **Motivação** — As características elétricas e de medição dependem da versão.
+- **Impacto** — Afeta compatibilidade elétrica e adequação às lixeiras.
+- **Prioridade** — Alta.
+- **Dependências** — [Q-001](#q-001) e documentação da variante.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — A definir.
+
+## Q-011
+
+Verificar a arquitetura para cinco sensores ultrassônicos cabeados por equipe.
+
+- **Categoria** — P03.
+- **Motivação** — É necessário avaliar cabos, interfaces e interferência entre medições.
+- **Impacto** — Afeta escalabilidade, sequenciamento e confiabilidade.
+- **Prioridade** — Alta.
+- **Dependências** — [Q-002](#q-002), [Q-010](#q-010), [Q-018](#q-018) e dimensões das lixeiras.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — [ADR-006](decisions.md#adr-006).
+
+## Q-012
+
+Identificar o T1592 e sua documentação técnica.
+
+- **Categoria** — P04.
+- **Motivação** — O identificador isolado é insuficiente para caracterizar o componente.
+- **Impacto** — Afeta a revisão de materiais e a integração do P04.
+- **Prioridade** — Alta.
+- **Dependências** — [Q-001](#q-001) e evidência de fabricante ou fornecedor.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — A definir.
+
+## Q-013
+
+Definir o método de medição do nível de água.
+
+- **Categoria** — P04.
+- **Motivação** — É necessário estabelecer método, calibração e tratamento de leituras inválidas.
+- **Impacto** — Afeta a indicação de 0 a 100%.
+- **Prioridade** — Alta.
+- **Dependências** — Características do reservatório e requisitos de P04.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — [ADR-007](decisions.md#adr-007).
+
+## Q-014
+
+Definir os sensores eletrônicos do P05.
+
+- **Categoria** — P05.
+- **Motivação** — As grandezas e condições de compostagem precisam ser especificadas.
+- **Impacto** — Afeta a instrumentação, sua proteção e o custo.
+- **Prioridade** — Média.
+- **Dependências** — Requisitos de P05 e condições ambientais.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — [ADR-008](decisions.md#adr-008).
+
+## Q-015
+
+Definir dimensões da caixa Patola.
+
+- **Categoria** — Montagem.
+- **Motivação** — A referência do handoff informa apenas o tipo de caixa.
+- **Impacto** — Afeta montagem, acessibilidade e espaço interno.
+- **Prioridade** — Média.
+- **Dependências** — [Q-001](#q-001), [Q-016](#q-016) e dimensões dos módulos.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — A definir.
+
+## Q-016
+
+Definir placa de montagem e conectores.
+
+- **Categoria** — Montagem.
+- **Motivação** — A placa de fenolite e os conectores carecem de confirmação.
+- **Impacto** — Afeta manutenção, montagem e cabeamento.
+- **Prioridade** — Média.
+- **Dependências** — [Q-001](#q-001), [Q-002](#q-002), [Q-017](#q-017) e necessidades dos perfis.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — A definir.
+
+## Q-017
+
+Definir arquitetura de alimentação e proteção elétrica.
+
+- **Categoria** — Alimentação e proteção.
+- **Motivação** — Os perfis podem demandar tensões, correntes e proteções distintas.
+- **Impacto** — Afeta segurança e viabilidade elétrica.
+- **Prioridade** — Alta.
+- **Dependências** — [Q-006](#q-006), [Q-007](#q-007) e identificação das demais cargas.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — A definir.
+
+## Q-018
+
+Verificar GPIOs disponíveis e necessários por projeto.
+
+- **Categoria** — Pinagem.
+- **Motivação** — O orçamento de pinos depende da placa, das interfaces e dos periféricos.
+- **Impacto** — Afeta a viabilidade da arquitetura e a possível expansão.
+- **Prioridade** — Alta.
+- **Dependências** — [Q-002](#q-002), [Q-003](#q-003), [Q-004](#q-004), [Q-005](#q-005) e levantamento das interfaces.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — A definir.
+
+## Q-019
+
+Definir framework e ambiente de firmware.
+
+- **Categoria** — Firmware.
+- **Motivação** — O projeto ainda precisa avaliar as opções candidatas.
+- **Impacto** — Afeta compilação, manutenção e testes.
+- **Prioridade** — Média.
+- **Dependências** — [Q-002](#q-002) e critérios técnicos de seleção.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — A definir.
+
+## Q-020
+
+Definir protocolo de comunicação.
+
+- **Categoria** — Comunicação.
+- **Motivação** — As opções têm requisitos distintos de infraestrutura, segurança e recursos.
+- **Impacto** — Afeta interoperabilidade e operação simultânea.
+- **Prioridade** — Alta.
+- **Dependências** — [Q-022](#q-022), [Q-023](#q-023), [Q-025](#q-025) e cenários de uso.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — A definir.
+
+## Q-021
+
+Definir arquitetura e tecnologia do aplicativo.
+
+- **Categoria** — Aplicativo.
+- **Motivação** — As plataformas e fluxos ainda precisam de validação.
+- **Impacto** — Afeta distribuição, compatibilidade e manutenção.
+- **Prioridade** — Média.
+- **Dependências** — [Q-020](#q-020), [Q-022](#q-022), [Q-023](#q-023) e [Q-025](#q-025).
+- **Status** — `OPEN`.
+- **Decisão relacionada** — A definir.
+
+## Q-022
+
+Definir compatibilidade com Chromebooks.
+
+- **Categoria** — Compatibilidade.
+- **Motivação** — É preciso conhecer os recursos e restrições do ambiente escolar.
+- **Impacto** — Afeta a plataforma do aplicativo e a conexão com as centrais.
+- **Prioridade** — Alta.
+- **Dependências** — Inventário e políticas de uso dos Chromebooks.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — A definir.
+
+## Q-023
+
+Definir operação com e sem internet.
+
+- **Categoria** — Operação.
+- **Motivação** — Os cenários de conectividade escolar e offline ainda serão detalhados.
+- **Impacto** — Afeta a autonomia, a comunicação e a experiência de uso.
+- **Prioridade** — Alta.
+- **Dependências** — Caracterização da infraestrutura e dos fluxos escolares.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — [ADR-015](decisions.md#adr-015).
+
+## Q-024
+
+Definir persistência de configurações.
+
+- **Categoria** — Firmware.
+- **Motivação** — É preciso definir retenção, limites, recuperação e compatibilidade.
+- **Impacto** — Afeta operação após falhas de energia e atualizações.
+- **Prioridade** — Média.
+- **Dependências** — Requisitos de configuração e [Q-019](#q-019).
+- **Status** — `OPEN`.
+- **Decisão relacionada** — A definir.
+
+## Q-025
+
+Definir acesso de estudantes, equipes e administrador.
+
+- **Categoria** — Segurança.
+- **Motivação** — O controle deve respeitar os parâmetros autorizados e a associação de equipes às centrais.
+- **Impacto** — Afeta permissões, segurança e operação simultânea.
+- **Prioridade** — Alta.
+- **Dependências** — [Q-030](#q-030) e regras de uso do gestor.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — [ADR-003](decisions.md#adr-003).
+
+## Q-026
+
+Definir política de registro de dados.
+
+- **Categoria** — Dados.
+- **Motivação** — Dados históricos dependem de viabilidade e regras de retenção.
+- **Impacto** — Afeta armazenamento, privacidade e diagnóstico.
+- **Prioridade** — Média.
+- **Dependências** — Requisitos de monitoramento e regras institucionais de privacidade.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — A definir.
+
+## Q-027
+
+Definir procedimento de atualização de firmware.
+
+- **Categoria** — Firmware.
+- **Motivação** — São necessários controles de versão e recuperação de falhas.
+- **Impacto** — Afeta manutenção, segurança e compatibilidade.
+- **Prioridade** — Média.
+- **Dependências** — [Q-019](#q-019), [Q-024](#q-024) e requisitos de recuperação.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — A definir.
+
+## Q-028
+
+Definir orçamento disponível.
+
+- **Categoria** — Orçamento.
+- **Motivação** — O limite financeiro depende do gestor.
+- **Impacto** — Afeta a avaliação de alternativas e a escala de montagem.
+- **Prioridade** — Alta.
+- **Dependências** — Informação do gestor e dimensionamento inicial.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — [ADR-004](decisions.md#adr-004).
+
+## Q-029
+
+Definir critérios de homologação física.
+
+- **Categoria** — Homologação.
+- **Motivação** — A aprovação exige critérios e evidências para cada perfil.
+- **Impacto** — Afeta o aceite do piloto e das centrais finais.
+- **Prioridade** — Alta.
+- **Dependências** — Especificações, análise de riscos e condições de teste dos perfis.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — [ADR-014](decisions.md#adr-014).
+
+## Q-030
+
+Confirmar a distribuição das dez centrais entre projetos e equipes.
+
+- **Categoria** — Planejamento.
+- **Motivação** — O total é conhecido e a distribuição depende do planejamento pedagógico.
+- **Impacto** — Afeta quantidades por perfil e a BOM revisada.
+- **Prioridade** — Alta.
+- **Dependências** — Planejamento pedagógico e confirmação do gestor.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — [ADR-004](decisions.md#adr-004).
