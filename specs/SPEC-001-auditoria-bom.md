@@ -40,4 +40,6 @@ O plano de testes de A é documental e confere hashes, IDs, relações entre JSO
 ## Evidências e histórico
 
 - 11/12/2026 — DRAFT inicial no GATE-002A. Evidências e resultado no [histórico de execuções](../docs/run_log.md#run-003--gate-002a) e no [relatório de recuperação](../outputs/GATE-002A/RELATORIO_RECUPERACAO.md).
-- GATE-002B, GATE-002C e GATE-002D — `NOT_STARTED`.
+- 11/12/2026 — GATE-002B `PASS` documental. A [matriz](../hardware/bom/BOM_V4_AUDITORIA.md) classifica os 73 registros e referencia pendências de SKU e bancada. O [relatório](../outputs/GATE-002B/RELATORIO_AUDITORIA_TECNICA.md) registra riscos, orçamentos, arquiteturas e evidências. A arquitetura híbrida segue `PROPOSED`.
+- 11/12/2026 — GATE-002C `PASS` documental. A [BOM V5 candidata](../hardware/bom/BOM_V5_CANDIDATA.md) inclui custos parciais para quatro cenários, alternativas e linhas condicionais e bloqueadas. O [relatório 002C](../outputs/GATE-002C/RELATORIO_BOM_V5_CANDIDATA.md) documenta o aceite desta etapa.
+- GATE-002D — `NOT_STARTED`. A revisão pelo responsável depende de autorização própria. A especificação e a BOM candidata aguardam decisão.

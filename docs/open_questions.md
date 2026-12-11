@@ -412,3 +412,117 @@ Confirmar convenção de identificação das centrais e dos rótulos de bancada.
 | Q-028 a Q-030 | Custos históricos e distribuição planejada conhecidos. Orçamento disponível, homologação física e atribuição operacional dependem de confirmação. |
 
 Consulte a [classificação das divergências](../outputs/GATE-002A/RELATORIO_RECUPERACAO.md#divergências).
+
+## Evidências da auditoria GATE-002B
+
+A ficha Vishay de 1 A do 1N5819 confirma a divergência em Q-032. A19 permanece em recomendação de substituição, dependente de dimensionamento e bancada. Q-006, Q-017 e Q-018 receberam estimativas, com medições e decisões ainda pendentes. Q-005 requer verificação de recarga antes de aceitar célula primária. Q-031 permanece aberta para a especificação futura do P02, com parecer REMOVE para P02-01. Consulte as [evidências da auditoria](../outputs/GATE-002B/RELATORIO_AUDITORIA_TECNICA.md).
+
+## Q-034
+
+Selecionar topologia cabeada para cinco lixeiras e comprovar captura de Echo e contenção de falhas por canal.
+
+- **Categoria** — P03 · arquitetura dos ramais.
+- **Motivação** — A hipótese direta soma 39 sinais frente a 24 candidatos.
+- **Impacto** — Afeta alcance, latência, falso preenchimento e manutenção.
+- **Prioridade** — Alta.
+- **Dependências** — Q-010, Q-011, Q-017 e Q-018. Levantamento por lixeira e ensaio de cinco ramais.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — [ADR-006](decisions.md#adr-006).
+
+## Q-035
+
+Gabaritar placa, caixa e conectores e decidir mecanismo de manutenção e sinalização física.
+
+- **Categoria** — Montagem · volume e interfaces.
+- **Motivação** — A DevKit de referência quase ocupa o comprimento da fenolite. A caixa anuncia dimensões externas e IP de fábrica.
+- **Impacto** — Afeta segurança, térmica, reposição e vedação.
+- **Prioridade** — Alta.
+- **Dependências** — Q-015, Q-016 e Q-029. Amostras físicas e gabarito sem PCB.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — [ADR-018](decisions.md#adr-018).
+
+## Q-036
+
+Verificar TFT e slot integrado, escrita de SD e política de retenção.
+
+- **Categoria** — Armazenamento · SPI e retenção.
+- **Motivação** — Pinout, níveis, MISO, corrente de backlight e comportamento em perda de energia dependem da revisão.
+- **Impacto** — Afeta histórico offline e estabilidade da interface local.
+- **Prioridade** — Alta.
+- **Dependências** — Q-003, Q-004 e Q-026. Testar coatividade, corte e compatibilidade com cartão.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — [ADR-021](decisions.md#adr-021).
+
+## Q-037
+
+Avaliar a proposta C híbrida e confirmar funções comuns versus recursos didáticos ou de perfil.
+
+- **Categoria** — Arquitetura · núcleo e kits didáticos.
+- **Motivação** — Sensores comuns, toque e buzzer podem ser realocados sem perda das funções obrigatórias se houver kits adequados.
+- **Impacto** — Afeta educação, estoque, orçamento, GPIO e montagem.
+- **Prioridade** — Alta.
+- **Dependências** — Decisão do gestor, Q-009, Q-018 e Q-028, com validação das funções de interface.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — [ADR-016](decisions.md#adr-016).
+
+## Q-038
+
+Validar T1592 ou alternativa contínua no recipiente e conferir BME280 genuíno.
+
+- **Categoria** — P04 · metrologia e ambiente.
+- **Motivação** — Faixa útil, condutividade, corrosão e condensação não estão resolvidas documentalmente.
+- **Impacto** — Afeta o nível 0–100% e a precisão meteorológica.
+- **Prioridade** — Alta.
+- **Dependências** — Q-012, Q-013 e Q-029. Recipiente, exposição e tolerância a definir.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — [ADR-007](decisions.md#adr-007).
+
+## Q-039
+
+Qualificar duas sondas, ligação com VDD dedicado e conector polarizado.
+
+- **Categoria** — P05 · 1-Wire e vedação.
+- **Motivação** — Dados do CI não descrevem resistência química, vedação e comprimento reais.
+- **Impacto** — Afeta identificação por ROM, estabilidade dos dados e troca de sondas.
+- **Prioridade** — Média.
+- **Dependências** — Q-014, Q-016 e Q-029. Ensaiar cabos e perda de um canal.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — [ADR-020](decisions.md#adr-020).
+
+## Q-040
+
+Inventariar instrumentos, consumíveis, peças e capacidade de reposição.
+
+- **Categoria** — Bancada · estoque e reposição.
+- **Motivação** — Os quantitativos da V4 são históricos e o inventário escolar não foi apresentado.
+- **Impacto** — Afeta custo, repetibilidade dos testes e tempo de reparo.
+- **Prioridade** — Média.
+- **Dependências** — Q-028 e Q-029. Conferir condição, disponibilidade e prazo por SKU.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — A definir.
+
+## Q-041
+
+Confirmar preço, revisão e disponibilidade do lote da BOM V5 candidata.
+
+- **Categoria** — Aquisição e rastreabilidade.
+- **Motivação** — Preços variam por condição e CEP. Ofertas de maior impacto, como ESP32, caixas, fontes e sensores P03, precisam corresponder às variantes e quantidades escolhidas.
+- **Impacto** — Afeta orçamento A–D, estoque e compatibilidade de lote.
+- **Prioridade** — Alta.
+- **Dependências** — Q-002, Q-010, Q-015, Q-017, Q-028 e Q-040. Confirmar preço do cabo por metro apenas após o levantamento do P03.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — A definir na revisão da BOM.
+
+## Q-042
+
+Definir reaproveitamento do piloto e os itens de bancada a adquirir.
+
+- **Categoria** — Implantação e inventário.
+- **Motivação** — O cenário D depende de inventário. O piloto pode integrar o lote das dez centrais se o responsável comprovar a adequação.
+- **Impacto** — Afeta quantidades incrementais, ferramentas, kits didáticos e reservas.
+- **Prioridade** — Média.
+- **Dependências** — Q-029, Q-037 e Q-040.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — [ADR-014](decisions.md#adr-014), ainda proposta.
+
+A [lista de pendências V5](../hardware/bom/PENDENCIAS_SELECAO_V5.md) registra bloqueios de seleção e verificação física. As questões históricas conservam seus estados.

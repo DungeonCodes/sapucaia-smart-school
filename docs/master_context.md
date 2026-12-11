@@ -105,9 +105,17 @@ Avaliar compatibilidade com Chromebooks, infraestrutura escolar, segurança, fac
 | GATE-011 | Homologação física dos cinco projetos. |
 | GATE-012 | Montagem e validação das dez centrais. |
 
-A ordem pode ser revista por decisão documentada. Quando necessário, a prototipagem física poderá ser antecipada com autorização específica para validar premissas elétricas antes de investimentos maiores. O **GATE-002A está `PASS`** documental. A próxima etapa autorizável é **GATE-002B — Auditoria técnica**, em `NOT_STARTED`, assim como 002C e 002D. Consulte a [SPEC-001 em DRAFT](../specs/SPEC-001-auditoria-bom.md) e o [histórico](run_log.md).
+A ordem pode ser revista por decisão documentada. Quando necessário, a prototipagem física poderá ser antecipada com autorização específica para validar premissas elétricas antes de investimentos maiores. **GATE-002A, GATE-002B e GATE-002C estão `PASS` documental.** O **GATE-002D**, revisão pelo responsável, é a próxima etapa autorizável e permanece `NOT_STARTED`. Consulte a [SPEC-001 em DRAFT](../specs/SPEC-001-auditoria-bom.md) e o [histórico](run_log.md).
+
+### Parecer eletrônico do GATE-002B
+
+**PROPOSED.** Central híbrida C com núcleo comum e periféricos específicos. A matriz documental cobre 73 linhas e propõe realocar sensores e acionamento, retirar áudio histórico do escopo do P02 e reavaliar proteção de entrada, montagem e conector das sondas. A configuração final da placa comercial, leitores, RTC, cabos e alimentação depende dos ensaios documentados.
+
+O P03 cabeado permanece com cinco lixeiras. A hipótese direta requer 39 GPIO frente a 24 candidatos na DevKit N16R8 de referência. A solução cabeada de seleção com captura temporal e PWM local é candidata de 20 sinais e exige validação. A corrente P03 é estimativa de 0,32/0,80/1,39 A a 5 V em três regimes. A proteção A19 e o caminho de 3,3 V precisam de revisão. Consulte a [matriz de auditoria](../hardware/bom/BOM_V4_AUDITORIA.md), os [orçamentos](../hardware/analysis/README.md) e o [relatório](../outputs/GATE-002B/RELATORIO_AUDITORIA_TECNICA.md).
 
 ### Orientação futura para a BOM V5
+
+A [BOM V5 candidata](../hardware/bom/BOM_V5_CANDIDATA.md) usa a arquitetura híbrida C em escopo `PROPOSED`. Inclui [cotações brasileiras](../hardware/bom/COTACOES_V5.csv), [quatro cenários](../hardware/bom/CENARIOS_AQUISICAO_V5.md) e o [mapa dos 73 IDs V4](../hardware/bom/COMPARATIVO_BOM_V4_V5.md). As seleções de proteção de entrada, driver P01 e interfaces P03 permanecem condicionadas à engenharia e ao piloto. Os subtotais são parciais. O gestor ainda deve confirmar inventário, faixa do nível, geometria das lixeiras e orçamento. Consulte o [relatório 002C](../outputs/GATE-002C/RELATORIO_BOM_V5_CANDIDATA.md).
 
 Preservar a BOM V4 original e vincular cada item da V5 ao registro de origem, indicando se foi mantido, alterado, adicionado ou removido. Registrar itens novos e mudanças com justificativa. Preparar a lista para análise e aprovação.
 

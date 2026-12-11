@@ -86,3 +86,37 @@ Os horários usam o fuso America/Sao_Paulo (UTC−03:00). Os resultados dos GATE
 - [x] Requisitos da central e P01 a P05, divergências, questões e SPEC-001 DRAFT documentados.
 - [x] Origem preservada, sem dados técnicos presumidos, troca de componentes, novos preços, implementações, compras, commit ou push.
 - [x] Evidências e limitações registradas neste histórico.
+
+## RUN-004 — GATE-002B
+
+- **Data e horário** — 11/12/2026, precheck às 14:41:52 e conclusão documental na mesma execução, America/Sao_Paulo (UTC−03:00).
+- **Agente** — Codex, execução individual.
+- **Modelo** — MODELO NÃO VERIFICADO.
+- **Objetivo e pré-requisitos** — Auditar 73 registros, após GATE-002A PASS e autorização explícita para 002B.
+- **Escopo autorizado** — Auditoria documental de engenharia, orçamentos preliminares, candidatos, análise histórica de custos e pendências de bancada. Origem somente leitura.
+- **Arquivos consultados** — AGENTS.md, contexto, ADRs, questões, histórico, SPEC-001, Markdown original e consolidado, CSV V4, proveniência, requisitos e relatório GATE-002A. Da CENTRAL, arquitetura técnica, compatibilidade elétrica e comparativo REV2. Referências externas na [lista técnica](../docs/references/FONTES_TECNICAS_HARDWARE.md).
+- **Arquivos criados** — `hardware/bom/BOM_V4_AUDITORIA.csv`, `hardware/bom/BOM_V4_AUDITORIA.md`, `hardware/bom/COMPONENTES_AUSENTES_CANDIDATOS.md`, `hardware/bom/ANALISE_ECONOMICA_PRELIMINAR.md`, `hardware/analysis/README.md`, `hardware/analysis/ANALISE_CENTRAL_COMUM.md`, `hardware/analysis/ORCAMENTO_PRELIMINAR_GPIO.md`, `hardware/analysis/ORCAMENTO_PRELIMINAR_CORRENTE.md`, `hardware/analysis/ANALISE_ALIMENTACAO_PROTECAO.md`, `hardware/analysis/ANALISE_MONTAGEM_MECANICA.md`, `hardware/analysis/ANALISE_P01.md`, `hardware/analysis/ANALISE_P02.md`, `hardware/analysis/ANALISE_P03.md`, `hardware/analysis/ANALISE_P04.md`, `hardware/analysis/ANALISE_P05.md`, `docs/references/FONTES_TECNICAS_HARDWARE.md` e `outputs/GATE-002B/RELATORIO_AUDITORIA_TECNICA.md`.
+- **Arquivos modificados** — `docs/master_context.md`, `docs/open_questions.md`, `docs/run_log.md` e `specs/SPEC-001-auditoria-bom.md`. A especificação permanece em DRAFT.
+- **Evidências e resultados** — 73 IDs únicos alinhados à V4, quantidades preservadas e matriz CSV/Markdown consistente. 27 KEEP, 3 REPLACE, 1 REMOVE, 12 OPTIONAL, 6 RELOCATE e 24 REVIEW. Orçamentos de GPIO e corrente e cálculos históricos conferidos. Links locais, IDs de fonte, estados das questões e integridade dos arquivos verificados, incluindo arquivos não rastreados. Hashes SHA-256 da V4 original e consolidada iguais aos do precheck.
+- **Git** — Raízes verificadas e working trees inicialmente limpas. Em `main`, o destino manteve HEAD `3bbb9b14983d6360512d3f2e03928fdbf525d5cf` e recebeu apenas os arquivos documentais deste GATE. A origem manteve HEAD `a9016f62af6b2d70dcfb32bd291d30b1ce852af8` e working tree limpa. Status, diff stat e diff check executados nos dois repositórios, sem escrita Git.
+- **Limitações** — Parte dos módulos comerciais tem fabricante/revisão desconhecidos. Características de CI e de placa de referência têm escopos limitados. Correntes de sistema, compatibilidade física e de interfaces, proteção, campo e térmica aguardam ensaio. Nenhum equipamento foi alterado ou homologado. A análise econômica é histórica e condicional.
+- **Status** — `PASS` documental. [Relatório da auditoria](../outputs/GATE-002B/RELATORIO_AUDITORIA_TECNICA.md)
+- **Pendências** — Q-034 a Q-040 abertas. As questões anteriores permanecem com seus estados. Arquitetura híbrida C segue PROPOSED. Pressupostos de perfil e SKU, estoque, Q-032 e ensaios permanecem pendentes.
+- **Próxima ação recomendada** — GATE-002C, revisão e elaboração da BOM V5 candidata, mediante autorização específica.
+
+## RUN-005 — GATE-002C
+
+- **Data e horário** — 11/12/2026, precheck às 15:09:10, America/Sao_Paulo (UTC−03:00).
+- **Agente** — Codex, execução individual.
+- **Modelo** — MODELO NÃO VERIFICADO.
+- **Objetivo e pré-requisitos** — Elaborar e comparar a BOM V5 candidata após GATE-002B PASS documental e autorização específica.
+- **Escopo autorizado** — Seleção documental, pesquisa comercial brasileira, rastreabilidade e orçamento parcial dos quatro cenários. A etapa excluiu compra, testes físicos, produção e aprovação de ADRs.
+- **Arquivos consultados** — AGENTS.md, contexto, decisões, questões, histórico, SPEC-001, V4 consolidada, matriz 002B CSV e Markdown, componentes ausentes, análise econômica, análises de central, GPIO, corrente, proteção, montagem e P01–P05, fontes técnicas, requisitos recuperados e relatório 002B. As consultas comerciais estão no CSV próprio, datadas de 11/12/2026.
+- **Arquivos criados** — `hardware/bom/BOM_V5_CANDIDATA.csv`, `hardware/bom/BOM_V5_CANDIDATA.md`, `hardware/bom/COMPARATIVO_BOM_V4_V5.md`, `hardware/bom/COTACOES_V5.csv`, `hardware/bom/ALTERNATIVAS_COMPONENTES_V5.md`, `hardware/bom/CENARIOS_AQUISICAO_V5.md`, `hardware/bom/PENDENCIAS_SELECAO_V5.md` e `outputs/GATE-002C/RELATORIO_BOM_V5_CANDIDATA.md`.
+- **Arquivos modificados** — `docs/master_context.md`, `docs/open_questions.md`, `docs/run_log.md` e `specs/SPEC-001-auditoria-bom.md`. Essas quatro trilhas já continham as alterações do GATE-002B no precheck, preservadas com adições pontuais.
+- **Resultados** — 72 linhas V5, quatro alternativas fora dos cenários, 73 IDs V4 rastreados e 72 registros comerciais incluindo fontes sem preço ou estoque confirmado. Subtotais conhecidos A R$ 419,86, B R$ 1.147,29, C R$ 5.563,06 e D R$ 6.976,16 com ferramentas. D sem ferramentas R$ 5.847,94. Todos excluem frete e linhas sem preço.
+- **Verificações** — Reabertura das entregas, equivalência de linha CSV/Markdown, referências comerciais e locais, cobertura e unicidade de IDs, estados de seleção, totalizações e quantidades dos cenários. Conferidos hashes SHA-256 da V4 original, consolidada e matriz de auditoria antes e depois. Conferidos `git status --short`, `git diff --stat` e `git diff --check`, incluindo inventário dos não rastreados. Origem em `main`, HEAD `a9016f62af6b2d70dcfb32bd291d30b1ce852af8`, limpa no início e no fim. Destino em `main`, HEAD `3bbb9b14983d6360512d3f2e03928fdbf525d5cf`, com 17 arquivos não rastreados preexistentes do 002B e oito novos de 002C.
+- **Limitações** — CEP e condições comerciais não garantidos, inventário escolar desconhecido, variantes e geometrias a confirmar. Frete, pacote efetivo, estoque por lote e preços das linhas abertas precisam de confirmação. O aceite não é de compra ou homologação física.
+- **Status** — `PASS` documental. [Relatório da BOM candidata](../outputs/GATE-002C/RELATORIO_BOM_V5_CANDIDATA.md)
+- **Pendências** — Q-041 e Q-042 abertas. Proteção de entrada, drive de P01, P03 e condições físicas do piloto permanecem pendentes. Nenhuma questão anterior encerrada.
+- **Próxima ação recomendada** — GATE-002D, revisão e aprovação documental pelo responsável, mediante autorização.
