@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 465" role="img" aria-labelledby="title desc">
+  <title id="title">Gabarito de furação preliminar</title>
+  <desc id="desc">Conceitual, não homologado, pendente de medições físicas. P4/chave na lateral e ramais inferiores. As marcas são conceituais.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#37576d"/></marker></defs>
+  <style>text{font:14px system-ui,sans-serif;fill:#18364d}.title{font:bold 24px system-ui,sans-serif}.small{font:13px system-ui,sans-serif}.background{fill:#fcfdfd}.outer{fill:#f1f6f8;stroke:#8caab6;stroke-width:2}.n{fill:#e1f4f1;stroke:#327d71}.power{fill:#fff3d9;stroke:#aa7220}.ext{fill:#e7eff9;stroke:#5c7f9d}.clear{fill:#eef8ff;stroke:#6b95ae}.arrow{fill:none;stroke:#37576d;stroke-width:1.75;marker-end:url(#arrow)}.guide{fill:none;stroke:#8caab6;stroke-dasharray:5 6}</style>
+  <rect width="940" height="465" class="background"/>
+  <text x="35" y="33" class="title">24 · Gabarito de furação preliminar</text>
+  <text x="35" y="57" class="small">CONCEITUAL · NÃO HOMOLOGADO · PENDENTE DE MEDIÇÕES FÍSICAS</text>
+  <rect class="outer" x="130" y="83" width="670" height="330" rx="15"/>
+  <text x="161" y="118" class="">Vista de referência · verificar parede e folga</text>
+  <g><rect x="160" y="147" width="600" height="62" rx="5" class="n"/><text x="460" y="183" text-anchor="middle">Zona de ancoragem existente, identificar B1…Bn</text></g>
+  <g><rect x="160" y="230" width="600" height="62" rx="5" class="power"/><text x="460" y="266" text-anchor="middle">Região de P4, chave e controles na face lateral</text></g>
+  <g><rect x="160" y="313" width="600" height="62" rx="5" class="ext"/><text x="460" y="349" text-anchor="middle">Região inferior · marcas G1…Gn por perfil</text></g>
+  <text x="179" y="399" class="">Transferir medidas ao projeto somente após piloto e gabarito.</text>
+  <text x="35" y="446" class="small">P4/chave na lateral e ramais inferiores. As marcas são conceituais.</text>
+</svg>

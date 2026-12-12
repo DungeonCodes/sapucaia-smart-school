@@ -14,7 +14,7 @@ O dimensionamento inicial prevê **dez centrais inteligentes** para cinco projet
 
 ## Estado do projeto
 
-O **GATE-002D** concluiu a padronização conceitual das centrais e registrou a [BOM V5 REV1 candidata](hardware/bom/BOM_V5_REV1.md). O próximo passo técnico, mediante autorização, é o **GATE-003**, arquitetura elétrica e dimensionamento. [Histórico](docs/run_log.md)
+O **GATE-003** concluiu a engenharia elétrica e mecânica documental com a [BOM V5 REV1](hardware/bom/BOM_V5_REV1.md) como referência. O próximo passo técnico, mediante autorização, é o **GATE-004**, pinagem, esquemas e detalhamento dos suportes. [Relatório GATE-003](outputs/GATE-003/RELATORIO_ARQUITETURA_ELETROMECANICA.md) · [Histórico](docs/run_log.md)
 
 ## Estrutura
 

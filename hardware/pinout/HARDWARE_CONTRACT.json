@@ -1,0 +1,1261 @@
+{
+  "schema_version": 1,
+  "estado": "CONDICIONAL",
+  "revisao": "GATE-004/A",
+  "fonte_gpio": "MAPA_GPIO_MASTER.csv",
+  "placa": "ESP32-S3-DevKitC-1 v1.1 oficial / WROOM-1-N16R8",
+  "dominios": [
+    "5V_PROT",
+    "3V3_DEV",
+    "3V3_PER",
+    "12V_P01_ISOLADO"
+  ],
+  "gpio": [
+    {
+      "gpio": 0,
+      "terminal": "J3.14",
+      "nome_funcional": "STRAP_BOOT",
+      "perfil": "MANUTENCAO",
+      "direcao": "sem ligação nova",
+      "tensao_logica": "conforme DevKit",
+      "estado_inicial": "original da placa",
+      "pull": "sem adição",
+      "periferico": "BOOT, circuito original",
+      "restricoes": "preservar",
+      "status": "CONFIRMADO DOCUMENTALMENTE",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 1,
+      "terminal": "J3.4",
+      "nome_funcional": "SOLO_ADC",
+      "perfil": "P01",
+      "direcao": "IN",
+      "tensao_logica": "3,3 V DEV",
+      "estado_inicial": "entrada passiva",
+      "pull": "PD via divisor",
+      "periferico": "ADC1_CH0",
+      "restricoes": "≤3,0 V no nó",
+      "status": "CONDICIONAL",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 1,
+      "terminal": "J3.4",
+      "nome_funcional": "ECHO_RMT_N",
+      "perfil": "P03",
+      "direcao": "IN",
+      "tensao_logica": "3,3 V DEV",
+      "estado_inicial": "alto; captura bloqueada pela sequência",
+      "pull": "PU 47 kΩ DEV",
+      "periferico": "RMT RX / U34",
+      "restricoes": "recebe pulso invertido",
+      "status": "CONDICIONAL",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 1,
+      "terminal": "J3.4",
+      "nome_funcional": "NIVEL_ADC",
+      "perfil": "P04",
+      "direcao": "IN",
+      "tensao_logica": "3,3 V DEV",
+      "estado_inicial": "entrada passiva",
+      "pull": "PD via divisor",
+      "periferico": "ADC1_CH0",
+      "restricoes": "faixa e curva por amostra",
+      "status": "CONDICIONAL",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 1,
+      "terminal": "J3.4",
+      "nome_funcional": "ONEWIRE_DQ",
+      "perfil": "P05",
+      "direcao": "IO_OD",
+      "tensao_logica": "3,3 V DEV",
+      "estado_inicial": "alto, barramento ocioso",
+      "pull": "PU 4,7 kΩ DEV",
+      "periferico": "1-Wire temporizado futuro",
+      "restricoes": "duas sondas, mesma rede",
+      "status": "CONDICIONAL",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 2,
+      "terminal": "J3.5",
+      "nome_funcional": "RGB_ARM_HEARTBEAT",
+      "perfil": "P03",
+      "direcao": "OUT",
+      "tensao_logica": "3,3 V DEV",
+      "estado_inicial": "baixo, OE desabilitado",
+      "pull": "PD 47 kΩ",
+      "periferico": "GPIO / U36 e Q36",
+      "restricoes": "pulso só com I²C válido",
+      "status": "CONDICIONAL",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 2,
+      "terminal": "J3.5",
+      "nome_funcional": "LDR_ADC",
+      "perfil": "P04",
+      "direcao": "IN",
+      "tensao_logica": "3,3 V DEV",
+      "estado_inicial": "entrada passiva",
+      "pull": "10 kΩ no divisor",
+      "periferico": "ADC1_CH1",
+      "restricoes": "sensibilidade a calibrar",
+      "status": "CONDICIONAL",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 2,
+      "terminal": "J3.5",
+      "nome_funcional": "DHT11_DATA",
+      "perfil": "P05",
+      "direcao": "IO_OD",
+      "tensao_logica": "3,3 V DEV",
+      "estado_inicial": "alto",
+      "pull": "PU 10 kΩ DEV",
+      "periferico": "GPIO temporizado",
+      "restricoes": "sem pull-up para 5 V",
+      "status": "CONDICIONAL",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 3,
+      "terminal": "J1.13",
+      "nome_funcional": "STRAP_JTAG",
+      "perfil": "RESERVADO",
+      "direcao": "sem ligação nova",
+      "tensao_logica": "conforme DevKit",
+      "estado_inicial": "original da placa",
+      "pull": "sem adição",
+      "periferico": "strapping de origem JTAG",
+      "restricoes": "preservar",
+      "status": "CONFIRMADO DOCUMENTALMENTE",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 4,
+      "terminal": "J1.4",
+      "nome_funcional": "LED_LOCAL_R",
+      "perfil": "COMUM",
+      "direcao": "OUT",
+      "tensao_logica": "3,3 V DEV",
+      "estado_inicial": "apagado",
+      "pull": "PD 47 kΩ",
+      "periferico": "LEDC / 680 Ω",
+      "restricoes": "LED cátodo comum",
+      "status": "CONDICIONAL",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 5,
+      "terminal": "J1.5",
+      "nome_funcional": "LED_LOCAL_G",
+      "perfil": "COMUM",
+      "direcao": "OUT",
+      "tensao_logica": "3,3 V DEV",
+      "estado_inicial": "apagado",
+      "pull": "PD 47 kΩ",
+      "periferico": "LEDC / 390 Ω",
+      "restricoes": "LED cátodo comum",
+      "status": "CONDICIONAL",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 6,
+      "terminal": "J1.6",
+      "nome_funcional": "LED_LOCAL_B",
+      "perfil": "COMUM",
+      "direcao": "OUT",
+      "tensao_logica": "3,3 V DEV",
+      "estado_inicial": "apagado",
+      "pull": "PD 47 kΩ",
+      "periferico": "LEDC / 390 Ω",
+      "restricoes": "LED cátodo comum",
+      "status": "CONDICIONAL",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 7,
+      "terminal": "J1.7",
+      "nome_funcional": "LED_FALHA",
+      "perfil": "COMUM",
+      "direcao": "OUT",
+      "tensao_logica": "3,3 V DEV",
+      "estado_inicial": "apagado",
+      "pull": "PD 47 kΩ",
+      "periferico": "GPIO / 680 Ω",
+      "restricoes": "indicação local",
+      "status": "CONDICIONAL",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 8,
+      "terminal": "J1.12",
+      "nome_funcional": "TFT_RST_N",
+      "perfil": "COMUM",
+      "direcao": "OUT",
+      "tensao_logica": "3,3 V DEV",
+      "estado_inicial": "baixo, reset",
+      "pull": "PD 47 kΩ",
+      "periferico": "GPIO / U03",
+      "restricoes": "3V3_PER via buffer",
+      "status": "CONDICIONAL",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 9,
+      "terminal": "J1.15",
+      "nome_funcional": "TFT_DC",
+      "perfil": "COMUM",
+      "direcao": "OUT",
+      "tensao_logica": "3,3 V DEV",
+      "estado_inicial": "baixo",
+      "pull": "PD 47 kΩ",
+      "periferico": "GPIO / U03",
+      "restricoes": "3V3_PER via buffer",
+      "status": "CONDICIONAL",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 10,
+      "terminal": "J1.16",
+      "nome_funcional": "TFT_CS_N",
+      "perfil": "COMUM",
+      "direcao": "OUT",
+      "tensao_logica": "3,3 V DEV",
+      "estado_inicial": "alto, inativo",
+      "pull": "PU 10 kΩ",
+      "periferico": "SPI2 / U03",
+      "restricoes": "CS exclusivo TFT",
+      "status": "CONDICIONAL",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 11,
+      "terminal": "J1.17",
+      "nome_funcional": "SPI_MOSI",
+      "perfil": "COMUM",
+      "direcao": "OUT",
+      "tensao_logica": "3,3 V DEV",
+      "estado_inicial": "baixo",
+      "pull": "PD 47 kΩ",
+      "periferico": "SPI2 / U03",
+      "restricoes": "comum TFT/SD",
+      "status": "CONDICIONAL",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 12,
+      "terminal": "J1.18",
+      "nome_funcional": "SPI_SCK",
+      "perfil": "COMUM",
+      "direcao": "OUT",
+      "tensao_logica": "3,3 V DEV",
+      "estado_inicial": "baixo, modo 0 de partida",
+      "pull": "PD 47 kΩ",
+      "periferico": "SPI2 / U03",
+      "restricoes": "comum TFT/SD",
+      "status": "CONDICIONAL",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 13,
+      "terminal": "J1.19",
+      "nome_funcional": "SPI_MISO",
+      "perfil": "COMUM",
+      "direcao": "IN",
+      "tensao_logica": "3,3 V DEV",
+      "estado_inicial": "baixo se ocioso",
+      "pull": "PD 47 kΩ no lado DEV",
+      "periferico": "SPI2 / U04",
+      "restricoes": "SD selecionado, TFT SDO aberto",
+      "status": "CONDICIONAL",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 14,
+      "terminal": "J1.20",
+      "nome_funcional": "SD_CS_N",
+      "perfil": "COMUM",
+      "direcao": "OUT",
+      "tensao_logica": "3,3 V DEV",
+      "estado_inicial": "alto, inativo",
+      "pull": "PU 10 kΩ",
+      "periferico": "SPI2 / U03",
+      "restricoes": "CS exclusivo microSD",
+      "status": "CONDICIONAL",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 15,
+      "terminal": "J1.8",
+      "nome_funcional": "BTN_A_N",
+      "perfil": "COMUM",
+      "direcao": "IN",
+      "tensao_logica": "3,3 V DEV",
+      "estado_inicial": "alto",
+      "pull": "PU 10 kΩ",
+      "periferico": "GPIO",
+      "restricoes": "botão para GND",
+      "status": "CONDICIONAL",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 16,
+      "terminal": "J1.9",
+      "nome_funcional": "BTN_B_N",
+      "perfil": "COMUM",
+      "direcao": "IN",
+      "tensao_logica": "3,3 V DEV",
+      "estado_inicial": "alto",
+      "pull": "PU 10 kΩ",
+      "periferico": "GPIO",
+      "restricoes": "botão para GND",
+      "status": "CONDICIONAL",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 17,
+      "terminal": "J1.10",
+      "nome_funcional": "I2C_SDA",
+      "perfil": "COMUM",
+      "direcao": "IO_OD",
+      "tensao_logica": "3,3 V DEV",
+      "estado_inicial": "alto",
+      "pull": "PU 4,7 kΩ DEV",
+      "periferico": "I²C0 / U05",
+      "restricoes": "segmentos DEV/PER",
+      "status": "CONDICIONAL",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 18,
+      "terminal": "J1.11",
+      "nome_funcional": "I2C_SCL",
+      "perfil": "COMUM",
+      "direcao": "IO_OD",
+      "tensao_logica": "3,3 V DEV",
+      "estado_inicial": "alto",
+      "pull": "PU 4,7 kΩ DEV",
+      "periferico": "I²C0 / U05",
+      "restricoes": "100 kHz inicial",
+      "status": "CONDICIONAL",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 19,
+      "terminal": "J3.20",
+      "nome_funcional": "USB_DM",
+      "perfil": "MANUTENCAO",
+      "direcao": "sem ligação nova",
+      "tensao_logica": "conforme DevKit",
+      "estado_inicial": "original da placa",
+      "pull": "sem adição",
+      "periferico": "USB nativo D−",
+      "restricoes": "preservar",
+      "status": "CONFIRMADO DOCUMENTALMENTE",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 20,
+      "terminal": "J3.19",
+      "nome_funcional": "USB_DP",
+      "perfil": "MANUTENCAO",
+      "direcao": "sem ligação nova",
+      "tensao_logica": "conforme DevKit",
+      "estado_inicial": "original da placa",
+      "pull": "sem adição",
+      "periferico": "USB nativo D+",
+      "restricoes": "preservar",
+      "status": "CONFIRMADO DOCUMENTALMENTE",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 21,
+      "terminal": "J3.18",
+      "nome_funcional": "VALVULA_CMD",
+      "perfil": "P01",
+      "direcao": "OUT",
+      "tensao_logica": "3,3 V DEV",
+      "estado_inicial": "baixo, válvula desenergizada",
+      "pull": "PD 47 kΩ",
+      "periferico": "GPIO / Q11 e U11",
+      "restricoes": "opto separa 12 V",
+      "status": "CONDICIONAL",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 21,
+      "terminal": "J3.18",
+      "nome_funcional": "TRIG_CMD",
+      "perfil": "P03",
+      "direcao": "OUT",
+      "tensao_logica": "3,3 V DEV",
+      "estado_inicial": "baixo",
+      "pull": "PD 4,7 kΩ",
+      "periferico": "GPIO ou RMT TX",
+      "restricoes": "saída 5 V só após decodificação habilitada",
+      "status": "CONDICIONAL",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 21,
+      "terminal": "J3.18",
+      "nome_funcional": "NIVEL_EN",
+      "perfil": "P04",
+      "direcao": "OUT",
+      "tensao_logica": "3,3 V DEV",
+      "estado_inicial": "baixo, alimentação desligada",
+      "pull": "PD 47 kΩ",
+      "periferico": "GPIO / U41",
+      "restricoes": "chave de carga",
+      "status": "CONDICIONAL",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 22,
+      "terminal": "—",
+      "nome_funcional": "FORA_HEADERS_22",
+      "perfil": "INDISPONIVEL",
+      "direcao": "—",
+      "tensao_logica": "—",
+      "estado_inicial": "—",
+      "pull": "—",
+      "periferico": "numeração ausente no SoC",
+      "restricoes": "sem alocação",
+      "status": "CONFIRMADO DOCUMENTALMENTE",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 23,
+      "terminal": "—",
+      "nome_funcional": "FORA_HEADERS_23",
+      "perfil": "INDISPONIVEL",
+      "direcao": "—",
+      "tensao_logica": "—",
+      "estado_inicial": "—",
+      "pull": "—",
+      "periferico": "numeração ausente no SoC",
+      "restricoes": "sem alocação",
+      "status": "CONFIRMADO DOCUMENTALMENTE",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 24,
+      "terminal": "—",
+      "nome_funcional": "FORA_HEADERS_24",
+      "perfil": "INDISPONIVEL",
+      "direcao": "—",
+      "tensao_logica": "—",
+      "estado_inicial": "—",
+      "pull": "—",
+      "periferico": "numeração ausente no SoC",
+      "restricoes": "sem alocação",
+      "status": "CONFIRMADO DOCUMENTALMENTE",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 25,
+      "terminal": "—",
+      "nome_funcional": "FORA_HEADERS_25",
+      "perfil": "INDISPONIVEL",
+      "direcao": "—",
+      "tensao_logica": "—",
+      "estado_inicial": "—",
+      "pull": "—",
+      "periferico": "numeração ausente no SoC",
+      "restricoes": "sem alocação",
+      "status": "CONFIRMADO DOCUMENTALMENTE",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 26,
+      "terminal": "—",
+      "nome_funcional": "FORA_HEADERS_26",
+      "perfil": "INDISPONIVEL",
+      "direcao": "—",
+      "tensao_logica": "—",
+      "estado_inicial": "—",
+      "pull": "—",
+      "periferico": "fora dos headers / domínio SPI0/1 conforme módulo",
+      "restricoes": "sem alocação",
+      "status": "CONFIRMADO DOCUMENTALMENTE",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 27,
+      "terminal": "—",
+      "nome_funcional": "FORA_HEADERS_27",
+      "perfil": "INDISPONIVEL",
+      "direcao": "—",
+      "tensao_logica": "—",
+      "estado_inicial": "—",
+      "pull": "—",
+      "periferico": "fora dos headers / domínio SPI0/1 conforme módulo",
+      "restricoes": "sem alocação",
+      "status": "CONFIRMADO DOCUMENTALMENTE",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 28,
+      "terminal": "—",
+      "nome_funcional": "FORA_HEADERS_28",
+      "perfil": "INDISPONIVEL",
+      "direcao": "—",
+      "tensao_logica": "—",
+      "estado_inicial": "—",
+      "pull": "—",
+      "periferico": "fora dos headers / domínio SPI0/1 conforme módulo",
+      "restricoes": "sem alocação",
+      "status": "CONFIRMADO DOCUMENTALMENTE",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 29,
+      "terminal": "—",
+      "nome_funcional": "FORA_HEADERS_29",
+      "perfil": "INDISPONIVEL",
+      "direcao": "—",
+      "tensao_logica": "—",
+      "estado_inicial": "—",
+      "pull": "—",
+      "periferico": "fora dos headers / domínio SPI0/1 conforme módulo",
+      "restricoes": "sem alocação",
+      "status": "CONFIRMADO DOCUMENTALMENTE",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 30,
+      "terminal": "—",
+      "nome_funcional": "FORA_HEADERS_30",
+      "perfil": "INDISPONIVEL",
+      "direcao": "—",
+      "tensao_logica": "—",
+      "estado_inicial": "—",
+      "pull": "—",
+      "periferico": "fora dos headers / domínio SPI0/1 conforme módulo",
+      "restricoes": "sem alocação",
+      "status": "CONFIRMADO DOCUMENTALMENTE",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 31,
+      "terminal": "—",
+      "nome_funcional": "FORA_HEADERS_31",
+      "perfil": "INDISPONIVEL",
+      "direcao": "—",
+      "tensao_logica": "—",
+      "estado_inicial": "—",
+      "pull": "—",
+      "periferico": "fora dos headers / domínio SPI0/1 conforme módulo",
+      "restricoes": "sem alocação",
+      "status": "CONFIRMADO DOCUMENTALMENTE",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 32,
+      "terminal": "—",
+      "nome_funcional": "FORA_HEADERS_32",
+      "perfil": "INDISPONIVEL",
+      "direcao": "—",
+      "tensao_logica": "—",
+      "estado_inicial": "—",
+      "pull": "—",
+      "periferico": "fora dos headers / domínio SPI0/1 conforme módulo",
+      "restricoes": "sem alocação",
+      "status": "CONFIRMADO DOCUMENTALMENTE",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 33,
+      "terminal": "—",
+      "nome_funcional": "FORA_HEADERS_33",
+      "perfil": "INDISPONIVEL",
+      "direcao": "—",
+      "tensao_logica": "—",
+      "estado_inicial": "—",
+      "pull": "—",
+      "periferico": "fora dos headers / domínio SPI0/1 conforme módulo",
+      "restricoes": "sem alocação",
+      "status": "CONFIRMADO DOCUMENTALMENTE",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 34,
+      "terminal": "—",
+      "nome_funcional": "FORA_HEADERS_34",
+      "perfil": "INDISPONIVEL",
+      "direcao": "—",
+      "tensao_logica": "—",
+      "estado_inicial": "—",
+      "pull": "—",
+      "periferico": "fora dos headers / domínio SPI0/1 conforme módulo",
+      "restricoes": "sem alocação",
+      "status": "CONFIRMADO DOCUMENTALMENTE",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 35,
+      "terminal": "J3.13",
+      "nome_funcional": "OCTAL_IO6",
+      "perfil": "INDISPONIVEL",
+      "direcao": "sem ligação nova",
+      "tensao_logica": "conforme DevKit",
+      "estado_inicial": "original da placa",
+      "pull": "sem adição",
+      "periferico": "memória octal N16R8",
+      "restricoes": "preservar",
+      "status": "CONFIRMADO DOCUMENTALMENTE",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 36,
+      "terminal": "J3.12",
+      "nome_funcional": "OCTAL_IO7",
+      "perfil": "INDISPONIVEL",
+      "direcao": "sem ligação nova",
+      "tensao_logica": "conforme DevKit",
+      "estado_inicial": "original da placa",
+      "pull": "sem adição",
+      "periferico": "memória octal N16R8",
+      "restricoes": "preservar",
+      "status": "CONFIRMADO DOCUMENTALMENTE",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 37,
+      "terminal": "J3.11",
+      "nome_funcional": "OCTAL_DQS",
+      "perfil": "INDISPONIVEL",
+      "direcao": "sem ligação nova",
+      "tensao_logica": "conforme DevKit",
+      "estado_inicial": "original da placa",
+      "pull": "sem adição",
+      "periferico": "memória octal N16R8",
+      "restricoes": "preservar",
+      "status": "CONFIRMADO DOCUMENTALMENTE",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 38,
+      "terminal": "J3.10",
+      "nome_funcional": "RGB_DEVKIT",
+      "perfil": "RESERVADO",
+      "direcao": "sem ligação nova",
+      "tensao_logica": "conforme DevKit",
+      "estado_inicial": "original da placa",
+      "pull": "sem adição",
+      "periferico": "LED da placa v1.1, v1.0 usa GPIO48",
+      "restricoes": "preservar",
+      "status": "CONFIRMADO DOCUMENTALMENTE",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 39,
+      "terminal": "J3.9",
+      "nome_funcional": "SEL_A0",
+      "perfil": "P03",
+      "direcao": "OUT",
+      "tensao_logica": "3,3 V DEV",
+      "estado_inicial": "baixo",
+      "pull": "PD 47 kΩ",
+      "periferico": "GPIO / U31",
+      "restricoes": "desabilitar JTAG externo",
+      "status": "CONDICIONAL",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 40,
+      "terminal": "J3.8",
+      "nome_funcional": "SEL_A1",
+      "perfil": "P03",
+      "direcao": "OUT",
+      "tensao_logica": "3,3 V DEV",
+      "estado_inicial": "baixo",
+      "pull": "PD 47 kΩ",
+      "periferico": "GPIO / U31",
+      "restricoes": "desabilitar JTAG externo",
+      "status": "CONDICIONAL",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 41,
+      "terminal": "J3.7",
+      "nome_funcional": "SEL_A2",
+      "perfil": "P03",
+      "direcao": "OUT",
+      "tensao_logica": "3,3 V DEV",
+      "estado_inicial": "baixo",
+      "pull": "PD 47 kΩ",
+      "periferico": "GPIO / U31",
+      "restricoes": "desabilitar JTAG externo",
+      "status": "CONDICIONAL",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 42,
+      "terminal": "J3.6",
+      "nome_funcional": "SELECT_ARM",
+      "perfil": "P03",
+      "direcao": "OUT",
+      "tensao_logica": "3,3 V DEV",
+      "estado_inicial": "baixo, seleção desabilitada",
+      "pull": "PD 47 kΩ",
+      "periferico": "GPIO / Q31",
+      "restricoes": "segundo intertravamento: TRIG baixo no boot",
+      "status": "CONDICIONAL",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 43,
+      "terminal": "J3.2",
+      "nome_funcional": "UART0_TX",
+      "perfil": "MANUTENCAO",
+      "direcao": "sem ligação nova",
+      "tensao_logica": "conforme DevKit",
+      "estado_inicial": "original da placa",
+      "pull": "sem adição",
+      "periferico": "bridge USB/UART",
+      "restricoes": "preservar",
+      "status": "CONFIRMADO DOCUMENTALMENTE",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 44,
+      "terminal": "J3.3",
+      "nome_funcional": "UART0_RX",
+      "perfil": "MANUTENCAO",
+      "direcao": "sem ligação nova",
+      "tensao_logica": "conforme DevKit",
+      "estado_inicial": "original da placa",
+      "pull": "sem adição",
+      "periferico": "bridge USB/UART",
+      "restricoes": "preservar",
+      "status": "CONFIRMADO DOCUMENTALMENTE",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 45,
+      "terminal": "J3.15",
+      "nome_funcional": "STRAP_VDD_SPI",
+      "perfil": "RESERVADO",
+      "direcao": "sem ligação nova",
+      "tensao_logica": "conforme DevKit",
+      "estado_inicial": "original da placa",
+      "pull": "sem adição",
+      "periferico": "strapping de alimentação da memória",
+      "restricoes": "preservar",
+      "status": "CONFIRMADO DOCUMENTALMENTE",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 46,
+      "terminal": "J1.14",
+      "nome_funcional": "STRAP_BOOT_46",
+      "perfil": "RESERVADO",
+      "direcao": "sem ligação nova",
+      "tensao_logica": "conforme DevKit",
+      "estado_inicial": "original da placa",
+      "pull": "sem adição",
+      "periferico": "strapping; sem uso funcional",
+      "restricoes": "preservar",
+      "status": "CONFIRMADO DOCUMENTALMENTE",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 47,
+      "terminal": "J3.17",
+      "nome_funcional": "MARGEM_GPIO47",
+      "perfil": "DISPONIVEL",
+      "direcao": "sem ligação nova",
+      "tensao_logica": "conforme DevKit",
+      "estado_inicial": "original da placa",
+      "pull": "sem adição",
+      "periferico": "sem conexão de projeto; conferir revisão",
+      "restricoes": "preservar",
+      "status": "CONFIRMADO DOCUMENTALMENTE",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    },
+    {
+      "gpio": 48,
+      "terminal": "J3.16",
+      "nome_funcional": "MARGEM_GPIO48",
+      "perfil": "DISPONIVEL",
+      "direcao": "sem ligação nova",
+      "tensao_logica": "conforme DevKit",
+      "estado_inicial": "original da placa",
+      "pull": "sem adição",
+      "periferico": "sem conexão na v1.1; RGB da v1.0",
+      "restricoes": "preservar",
+      "status": "CONFIRMADO DOCUMENTALMENTE",
+      "fonte": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+    }
+  ],
+  "perfis": {
+    "P01": {
+      "atuador": "válvula NC 12 V",
+      "seguro": "comando baixo e corte independente acessível",
+      "sensores": [
+        "solo ADC"
+      ]
+    },
+    "P02": {
+      "sensores": [
+        "AHT20",
+        "BH1750"
+      ],
+      "audio": false
+    },
+    "P03": {
+      "sensores": 5,
+      "rgb": 5,
+      "captura": "RMT RX, pulso baixo após inversor",
+      "canais_pwm": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          6,
+          7,
+          8
+        ],
+        [
+          9,
+          10,
+          11
+        ],
+        [
+          12,
+          13,
+          14
+        ]
+      ],
+      "reserva_pwm": 15,
+      "timeout_us_candidato": 60000,
+      "silencio_us_candidato": 60000,
+      "heartbeat_max_ms_candidato": 200,
+      "seguro": "TRIG baixo, seleção desabilitada, OE alto, drivers desligados"
+    },
+    "P04": {
+      "sensores": [
+        "BME280",
+        "T1592",
+        "LDR"
+      ],
+      "nivel_pct": [
+        0,
+        100
+      ],
+      "calibracao": "vazio/cheio/pontos intermediários medidos"
+    },
+    "P05": {
+      "sensores": [
+        "DS18B20 A",
+        "DS18B20 B",
+        "DHT11"
+      ],
+      "id_sonda": "ROM e posição física cadastradas"
+    }
+  },
+  "bus": {
+    "i2c": {
+      "frequencia_hz_candidata": 100000,
+      "enderecos": {
+        "DS3231": "0x68",
+        "AHT20": "0x38",
+        "BH1750": [
+          "0x23",
+          "0x5C"
+        ],
+        "PCA9685": "0x40",
+        "BME280": [
+          "0x76",
+          "0x77"
+        ]
+      },
+      "endereco_secundario_PCA9685": "0x70 All Call a controlar"
+    },
+    "spi2": {
+      "cs": [
+        "TFT_CS_N",
+        "SD_CS_N"
+      ],
+      "init_sd_max_hz": 400000
+    },
+    "onewire": {
+      "pull_ohms_candidato": 4700
+    }
+  },
+  "conectores": [
+    {
+      "id": "X00",
+      "nome": "ENTRADA_5V",
+      "perfil": "COMUM",
+      "tipo": "P4 fêmea de painel, 5,5 × 2,1 mm",
+      "tensao": "5 V",
+      "corrente": "conjunto ≥3 A DC",
+      "protecao": "F01 + eFuse",
+      "contatos": [
+        "centro:+5 V",
+        "luva:GND"
+      ],
+      "status": "BLOCKED"
+    },
+    {
+      "id": "X02",
+      "nome": "TFT_SD_INTERNO",
+      "perfil": "COMUM",
+      "tipo": "JST XH 10 vias no adaptador de chicote",
+      "tensao": "3,3 V PER",
+      "corrente": "≤0,300 A estimados",
+      "protecao": "CS separados, Ioff, RBL condicionado",
+      "contatos": [
+        "3V3_PER",
+        "GND",
+        "SCK",
+        "MOSI",
+        "SD_MISO",
+        "TFT_CS_N",
+        "SD_CS_N",
+        "TFT_DC",
+        "TFT_RST_N",
+        "BL_3V3"
+      ],
+      "status": "BLOCKED"
+    },
+    {
+      "id": "X03",
+      "nome": "RTC_INTERNO",
+      "perfil": "COMUM",
+      "tipo": "JST XH 4 vias",
+      "tensao": "3,3 V PER",
+      "corrente": "≤5 mA estimados",
+      "protecao": "I²C segmentado, verificar bateria",
+      "contatos": [
+        "3V3_PER",
+        "GND",
+        "SDA",
+        "SCL"
+      ],
+      "status": "CONDICIONAL"
+    },
+    {
+      "id": "X04",
+      "nome": "CONTROLES_LOCAIS",
+      "perfil": "COMUM",
+      "tipo": "JST XH 7 vias",
+      "tensao": "3,3 V DEV",
+      "corrente": "≤15 mA",
+      "protecao": "resistor por LED, botões ativos baixos",
+      "contatos": [
+        "GND",
+        "R",
+        "G",
+        "B",
+        "FALHA",
+        "BTN_A_N",
+        "BTN_B_N"
+      ],
+      "status": "CONDICIONAL"
+    },
+    {
+      "id": "USB01",
+      "nome": "USB_SERVICO",
+      "perfil": "COMUM",
+      "tipo": "USB da placa oficial; bridge ou nativo",
+      "tensao": "USB 5 V",
+      "corrente": "limitada à placa",
+      "protecao": "usar DevKit desligada da base",
+      "contatos": [
+        "VBUS",
+        "D−",
+        "D+",
+        "GND",
+        "CC conforme conector"
+      ],
+      "status": "CONDICIONAL"
+    },
+    {
+      "id": "X11",
+      "nome": "SOLO_ADC",
+      "perfil": "P01",
+      "tipo": "JST PH 3 vias em região protegida",
+      "tensao": "3,3 V DEV e ADC",
+      "corrente": "15 mA previstos",
+      "protecao": "R11/R12/C11, proteção ESD",
+      "contatos": [
+        "3V3_DEV",
+        "GND",
+        "SOLO_AO"
+      ],
+      "status": "CONDICIONAL"
+    },
+    {
+      "id": "X12",
+      "nome": "COMANDO_ISOLADO",
+      "perfil": "P01",
+      "tipo": "JST XH 2 vias em região protegida",
+      "tensao": "laço do LED em 3,3 V DEV",
+      "corrente": "≤10 mA",
+      "protecao": "opto U11, lado 12 V separado",
+      "contatos": [
+        "OPTO_LED_A por R14",
+        "OPTO_LED_K comutado"
+      ],
+      "status": "CONDICIONAL"
+    },
+    {
+      "id": "X13",
+      "nome": "ENTRADA_12V_P01",
+      "perfil": "P01",
+      "tipo": "XT30 polarizado e terminais da fonte protegidos",
+      "tensao": "12 V isolado",
+      "corrente": "fonte 2 A",
+      "protecao": "F11 e seccionamento S11",
+      "contatos": [
+        "+12 V",
+        "G12"
+      ],
+      "status": "CONDICIONAL"
+    },
+    {
+      "id": "X14",
+      "nome": "VALVULA_NF",
+      "perfil": "P01",
+      "tipo": "Micro-Fit 3.0 de 2 vias, alojamento protegido",
+      "tensao": "12 V isolado",
+      "corrente": "0,85 A comercial; medir pico",
+      "protecao": "F11, Q12 e D11",
+      "contatos": [
+        "+12 V protegido",
+        "VALV_LOW"
+      ],
+      "status": "CONDICIONAL"
+    },
+    {
+      "id": "X21",
+      "nome": "I2C_SALA",
+      "perfil": "P02",
+      "tipo": "JST XH 4 vias interno protegido; chicote pelo prensa-cabo",
+      "tensao": "3,3 V PER",
+      "corrente": "25 mA envelope",
+      "protecao": "I²C segmentado 100 kHz e TVS/ESD condicional",
+      "contatos": [
+        "3V3_PER",
+        "GND",
+        "SDA",
+        "SCL"
+      ],
+      "status": "CONDICIONAL"
+    },
+    {
+      "id": "X41",
+      "nome": "I2C_METEO",
+      "perfil": "P04",
+      "tipo": "JST XH 4 vias interno protegido; mesmo pinout de X21",
+      "tensao": "3,3 V PER",
+      "corrente": "12 mA envelope",
+      "protecao": "I²C segmentado 100 kHz, abrigo externo",
+      "contatos": [
+        "3V3_PER",
+        "GND",
+        "SDA",
+        "SCL"
+      ],
+      "status": "CONDICIONAL"
+    },
+    {
+      "id": "X31",
+      "nome": "LIXEIRA_1",
+      "perfil": "P03",
+      "tipo": "Molex Micro-Fit 3.0 43645/43640 de 8 vias, área protegida",
+      "tensao": "5 V TRIG/ECHO antes da adaptação",
+      "corrente": "≤70 mA por ramal estimados",
+      "protecao": "fusível/PPTC por ramo, TVS de sinal condicional",
+      "contatos": [
+        "+5 V pós F3x",
+        "GND_SONDA",
+        "TRIG",
+        "ECHO",
+        "R source",
+        "G source",
+        "B source",
+        "RGB_K"
+      ],
+      "status": "CONDICIONAL"
+    },
+    {
+      "id": "X32",
+      "nome": "LIXEIRA_2",
+      "perfil": "P03",
+      "tipo": "Molex Micro-Fit 3.0 43645/43640 de 8 vias, área protegida",
+      "tensao": "5 V TRIG/ECHO antes da adaptação",
+      "corrente": "≤70 mA por ramal estimados",
+      "protecao": "fusível/PPTC por ramo, TVS de sinal condicional",
+      "contatos": [
+        "+5 V pós F3x",
+        "GND_SONDA",
+        "TRIG",
+        "ECHO",
+        "R source",
+        "G source",
+        "B source",
+        "RGB_K"
+      ],
+      "status": "CONDICIONAL"
+    },
+    {
+      "id": "X33",
+      "nome": "LIXEIRA_3",
+      "perfil": "P03",
+      "tipo": "Molex Micro-Fit 3.0 43645/43640 de 8 vias, área protegida",
+      "tensao": "5 V TRIG/ECHO antes da adaptação",
+      "corrente": "≤70 mA por ramal estimados",
+      "protecao": "fusível/PPTC por ramo, TVS de sinal condicional",
+      "contatos": [
+        "+5 V pós F3x",
+        "GND_SONDA",
+        "TRIG",
+        "ECHO",
+        "R source",
+        "G source",
+        "B source",
+        "RGB_K"
+      ],
+      "status": "CONDICIONAL"
+    },
+    {
+      "id": "X34",
+      "nome": "LIXEIRA_4",
+      "perfil": "P03",
+      "tipo": "Molex Micro-Fit 3.0 43645/43640 de 8 vias, área protegida",
+      "tensao": "5 V TRIG/ECHO antes da adaptação",
+      "corrente": "≤70 mA por ramal estimados",
+      "protecao": "fusível/PPTC por ramo, TVS de sinal condicional",
+      "contatos": [
+        "+5 V pós F3x",
+        "GND_SONDA",
+        "TRIG",
+        "ECHO",
+        "R source",
+        "G source",
+        "B source",
+        "RGB_K"
+      ],
+      "status": "CONDICIONAL"
+    },
+    {
+      "id": "X35",
+      "nome": "LIXEIRA_5",
+      "perfil": "P03",
+      "tipo": "Molex Micro-Fit 3.0 43645/43640 de 8 vias, área protegida",
+      "tensao": "5 V TRIG/ECHO antes da adaptação",
+      "corrente": "≤70 mA por ramal estimados",
+      "protecao": "fusível/PPTC por ramo, TVS de sinal condicional",
+      "contatos": [
+        "+5 V pós F3x",
+        "GND_SONDA",
+        "TRIG",
+        "ECHO",
+        "R source",
+        "G source",
+        "B source",
+        "RGB_K"
+      ],
+      "status": "CONDICIONAL"
+    },
+    {
+      "id": "X42",
+      "nome": "NIVEL_ADC",
+      "perfil": "P04",
+      "tipo": "JST XH 3 vias em região protegida",
+      "tensao": "3,3 V DEV comutada e ADC",
+      "corrente": "39 mA no envelope do sensor",
+      "protecao": "U41 e divisor 15k/18k + RC",
+      "contatos": [
+        "3V3_SW",
+        "GND",
+        "T1592_AO"
+      ],
+      "status": "CONDICIONAL"
+    },
+    {
+      "id": "X43",
+      "nome": "LDR_ADC",
+      "perfil": "P04",
+      "tipo": "JST PH 2 vias em região protegida",
+      "tensao": "3,3 V DEV",
+      "corrente": "<1 mA de referência",
+      "protecao": "divisor no lado central",
+      "contatos": [
+        "3V3_DEV",
+        "LDR_RET"
+      ],
+      "status": "CONDICIONAL"
+    },
+    {
+      "id": "X51",
+      "nome": "ONEWIRE_SONDA_1",
+      "perfil": "P05",
+      "tipo": "JST JWPF 3 vias, união protegida; qualificar chicote",
+      "tensao": "3,3 V DEV",
+      "corrente": "≤2 mA/sonda",
+      "protecao": "pull-up comum 4,7 kΩ; ESD de baixa C",
+      "contatos": [
+        "3V3_DEV",
+        "GND",
+        "1-WIRE DQ"
+      ],
+      "status": "CONDICIONAL"
+    },
+    {
+      "id": "X52",
+      "nome": "ONEWIRE_SONDA_2",
+      "perfil": "P05",
+      "tipo": "JST JWPF 3 vias, união protegida; qualificar chicote",
+      "tensao": "3,3 V DEV",
+      "corrente": "≤2 mA/sonda",
+      "protecao": "pull-up comum 4,7 kΩ; ESD de baixa C",
+      "contatos": [
+        "3V3_DEV",
+        "GND",
+        "1-WIRE DQ"
+      ],
+      "status": "CONDICIONAL"
+    },
+    {
+      "id": "X53",
+      "nome": "AMBIENTE_DHT11",
+      "perfil": "P05",
+      "tipo": "JST XH 3 vias em região protegida",
+      "tensao": "3,3 V DEV",
+      "corrente": "≤8 mA envelope",
+      "protecao": "pull-up 10 kΩ DEV; verificar SKU em 3,3 V",
+      "contatos": [
+        "3V3_DEV",
+        "GND",
+        "DATA"
+      ],
+      "status": "CONDICIONAL"
+    }
+  ],
+  "dependencias": [
+    "Q-055 DevKit, expansão e SK3870",
+    "Q-056 proteção e USB",
+    "Q-057 Echo/PWM/cabos",
+    "Q-058 mecânica e medições",
+    "Q-059 bancada por perfil"
+  ]
+}

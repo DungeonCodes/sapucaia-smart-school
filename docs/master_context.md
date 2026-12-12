@@ -97,8 +97,8 @@ Avaliar compatibilidade com Chromebooks, infraestrutura escolar, segurança, fac
 | GATE-001 | Contextualização técnica inicial. |
 | GATE-002 | Recuperação, auditoria e revisão da BOM V4. Entregável pretendido é a BOM V5 revisada para análise e aprovação. |
 | GATE-002D | Registro das decisões conceituais e padronização da REV1. |
-| GATE-003 | Arquitetura elétrica e dimensionamento. |
-| GATE-004 | Pinagem, esquemas eletrônicos e conectores. |
+| GATE-003 | Engenharia elétrica e mecânica. |
+| GATE-004 | Pinagem, esquemas elétricos e detalhamento dos suportes. |
 | GATE-004A | BOM executiva para aquisição do piloto. |
 | GATE-005 | Seleção da stack tecnológica. |
 | GATE-006 | Desenvolvimento do firmware base. |
@@ -109,7 +109,11 @@ Avaliar compatibilidade com Chromebooks, infraestrutura escolar, segurança, fac
 | GATE-011 | Homologação física dos cinco projetos. |
 | GATE-012 | Produção e validação das dez centrais após homologação do piloto. |
 
-A ordem pode ser revista por decisão documentada. A prototipagem física requer autorização específica. **GATE-002A a GATE-002D estão `PASS` documental.** A próxima etapa autorizável é **GATE-003**, ainda `NOT_STARTED`. A REV1 permanece candidata e a compra do lote depende do piloto homologado. [SPEC-001](../specs/SPEC-001-auditoria-bom.md) · [Relatório 002D](../outputs/GATE-002D/RELATORIO_PADRONIZACAO_V5.md)
+A ordem pode ser revista por decisão documentada. A prototipagem física requer autorização específica. **GATE-002A a GATE-003 estão `PASS` documental.** A próxima etapa autorizável é **GATE-004**, ainda `NOT_STARTED`. A REV1 permanece referência e a compra do lote depende do piloto homologado. Os ensaios eletromecânicos do piloto podem ser iniciados com carga limitada e instrumentos após autorização, antes de concluir o software. [Relatório 002D](../outputs/GATE-002D/RELATORIO_PADRONIZACAO_V5.md) · [Relatório 003](../outputs/GATE-003/RELATORIO_ARQUITETURA_ELETROMECANICA.md)
+
+### Arquitetura candidata do GATE-003
+
+**PROPOSTO.** Separar regulação da DevKit e alimentação periférica, com proteção reversa, seccionamento DC e dois blocos WAGO independentes. P03 mantém cinco ramais cabeados, seleção e captura temporal, PWM separado e chicote de oito vias para ensaio. A montagem estuda base removível, moldura elevada do display, suportes WAGO e furação específica por perfil. Medir gabinete, ancoragens e módulos no piloto antes de definir placas, suportes ou recortes. [Elétrica](../hardware/architecture/ARQUITETURA_ELETRICA_GERAL.md) · [Mecânica](../hardware/mechanical/README.md) · [Pendências](open_questions.md)
 
 ### Parecer eletrônico do GATE-002B
 

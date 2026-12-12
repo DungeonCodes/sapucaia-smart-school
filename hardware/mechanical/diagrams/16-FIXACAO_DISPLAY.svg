@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 465" role="img" aria-labelledby="title desc">
+  <title id="title">Fixação do display</title>
+  <desc id="desc">Conceitual, não homologado, pendente de medições físicas. A retenção aplica esforço na PCB ou contorno previsto, com folga sobre o LCD.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#37576d"/></marker></defs>
+  <style>text{font:14px system-ui,sans-serif;fill:#18364d}.title{font:bold 24px system-ui,sans-serif}.small{font:13px system-ui,sans-serif}.background{fill:#fcfdfd}.outer{fill:#f1f6f8;stroke:#8caab6;stroke-width:2}.n{fill:#e1f4f1;stroke:#327d71}.power{fill:#fff3d9;stroke:#aa7220}.ext{fill:#e7eff9;stroke:#5c7f9d}.clear{fill:#eef8ff;stroke:#6b95ae}.arrow{fill:none;stroke:#37576d;stroke-width:1.75;marker-end:url(#arrow)}.guide{fill:none;stroke:#8caab6;stroke-dasharray:5 6}</style>
+  <rect width="940" height="465" class="background"/>
+  <text x="35" y="33" class="title">16 · Fixação do display</text>
+  <text x="35" y="57" class="small">CONCEITUAL · NÃO HOMOLOGADO · PENDENTE DE MEDIÇÕES FÍSICAS</text>
+  <g><rect x="112" y="95" width="710" height="37" rx="5" class="clear"/><text x="467" y="118.5" text-anchor="middle">Tampa transparente · sem recorte</text></g>
+  <g><rect x="213" y="151" width="498" height="32" rx="5" class="outer"/><text x="462" y="172" text-anchor="middle">Espaço sem contato com o LCD</text></g>
+  <g><rect x="280" y="203" width="362" height="42" rx="5" class="n"/><text x="461" y="229" text-anchor="middle">LCD e placa do TFT</text></g>
+  <g><rect x="210" y="246" width="500" height="35" rx="5" class="n"/><text x="460" y="268.5" text-anchor="middle">Apoio da PCB na moldura S01</text></g>
+  <g><rect x="244" y="293" width="140" height="65" rx="5" class="n"/><text x="314" y="330.5" text-anchor="middle">Coluna</text></g>
+  <g><rect x="536" y="293" width="140" height="65" rx="5" class="n"/><text x="606" y="330.5" text-anchor="middle">Coluna</text></g>
+  <g><rect x="112" y="362" width="710" height="35" rx="5" class="power"/><text x="467" y="384.5" text-anchor="middle">Base removível</text></g>
+  <text x="720" y="234" class="">Acesso ao SD</text>
+  <text x="35" y="446" class="small">A retenção aplica esforço na PCB ou contorno previsto, com folga sobre o LCD.</text>
+</svg>

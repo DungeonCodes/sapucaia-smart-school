@@ -136,3 +136,19 @@ Os horários usam o fuso America/Sao_Paulo (UTC−03:00). Os resultados dos GATE
 - **Limitações** — Preços sem frete, quantidades de estoque não asseguradas, ausência de BRL em ofertas críticas, faixa de aperto divergente entre fontes e montagem sem medidas físicas. Sem ensaios de carga, encaixe, tração ou vedação. Grau do conjunto em aberto. Compra, obra física, implementação e homologação ficaram fora do escopo.
 - **Status** — `PASS` documental. REV1 candidata, aprovada em conceito e pendente de engenharia elétrica.
 - **Próxima ação recomendada** — GATE-003, arquitetura elétrica e dimensionamento, mediante autorização. Prever BOM executiva do piloto no GATE-004A e compra do lote após homologação do piloto.
+
+## RUN-007 — GATE-003
+
+- **Data e hora** — 11/12/2026, precheck às 16:26:35, America/Sao_Paulo (UTC−03:00).
+- **Agente** — Codex, execução individual.
+- **Modelo** — MODELO NÃO VERIFICADO.
+- **Objetivo** — Engenharia elétrica e mecânica documental da central comum e cinco perfis após aceite 002D.
+- **Arquivos consultados** — AGENTS, contexto, ADRs, questões, histórico, SPEC-001, REV1, cotações, cenários, requisitos, análises de expansão, fonte, P4, chave, vedação, GPIO/corrente, arquitetura/P03 conceituais, gabarito e relatório 002D. Consultas externas datadas no registro de fontes.
+- **Arquivos criados** — 90 arquivos, incluindo SPEC-002/003, arquitetura elétrica, engenharia mecânica, matrizes, orçamento, FMEA, ensaios, BOM mecânica, 24 Mermaid e 24 SVG com dois índices, fontes e relatório.
+- **Arquivos modificados** — README.md, docs/README.md, docs/master_context.md, docs/decisions.md, docs/open_questions.md, docs/run_log.md, specs/README.md, hardware/README.md, hardware/architecture/README.md, hardware/analysis/README.md e hardware/bom/README.md.
+- **Resultados** — P03 1,290 A nominal, 1,323 A no estresse e 22 de 24 GPIO candidatos. BOM mecânica com 20 linhas, R$ 82,64 por central e R$ 826,40 em dez, rateados e parciais. Matriz mecânica com 21, cabos V2 com 17 e FMEA com 24 registros. ADR-033 a ADR-036 são `PROPOSED`, Q-050 a Q-054 `OPEN`.
+- **Verificações** — Reabertura de arquivos, referências locais, equivalência CSV/Markdown, recálculo elétrico e mecânico, pares Mermaid/SVG e validade XML. Cinco SHA-256 da REV1 preservados. Git de leitura nos dois repositórios e revisão do conjunto não rastreado.
+- **Estado Git** — Destino main em `f797b55ad0e159b6ad2d61dbc6d19ef1f80ce690`, inicialmente limpo, com 90 arquivos novos e 11 modificados nesta execução. Origem main em `a9016f62af6b2d70dcfb32bd291d30b1ce852af8`, limpa e hash do arquivo-base conferido. Sem commit ou push.
+- **Limitações** — Ensaios físicos pendentes, placa e módulos por lote, parede e furação sem cotas medidas, seletividade e vedação global condicionadas, modelo de fabricação, preço WAGO BRL, estoque e custo final de impressão pendentes. Compra, fabricação e homologação ficaram fora do escopo.
+- **Status** — `PASS` documental. [Relatório](../outputs/GATE-003/RELATORIO_ARQUITETURA_ELETROMECANICA.md)
+- **Próxima ação** — GATE-004 apenas após autorização, com levantamento dimensional antes do detalhamento de fixadores e suportes. GATE-004A mantém a BOM executiva do piloto.

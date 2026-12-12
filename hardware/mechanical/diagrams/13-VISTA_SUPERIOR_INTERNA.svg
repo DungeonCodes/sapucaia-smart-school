@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 465" role="img" aria-labelledby="title desc">
+  <title id="title">Vista superior interna</title>
+  <desc id="desc">Conceitual, não homologado, pendente de medições físicas. Preservar área da antena, folga de ferramentas e corredor de retirada.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#37576d"/></marker></defs>
+  <style>text{font:14px system-ui,sans-serif;fill:#18364d}.title{font:bold 24px system-ui,sans-serif}.small{font:13px system-ui,sans-serif}.background{fill:#fcfdfd}.outer{fill:#f1f6f8;stroke:#8caab6;stroke-width:2}.n{fill:#e1f4f1;stroke:#327d71}.power{fill:#fff3d9;stroke:#aa7220}.ext{fill:#e7eff9;stroke:#5c7f9d}.clear{fill:#eef8ff;stroke:#6b95ae}.arrow{fill:none;stroke:#37576d;stroke-width:1.75;marker-end:url(#arrow)}.guide{fill:none;stroke:#8caab6;stroke-dasharray:5 6}</style>
+  <rect width="940" height="465" class="background"/>
+  <text x="35" y="33" class="title">13 · Vista superior interna</text>
+  <text x="35" y="57" class="small">CONCEITUAL · NÃO HOMOLOGADO · PENDENTE DE MEDIÇÕES FÍSICAS</text>
+  <rect class="outer" x="74" y="81" width="792" height="275" rx="15"/>
+  <text x="100" y="107" class="">Tampa aberta · área da junta</text>
+  <g><rect x="100" y="123" width="230" height="58" rx="5" class="n"/><text x="215" y="157" text-anchor="middle">Expansão e ESP32 removível</text></g>
+  <g><rect x="352" y="123" width="230" height="58" rx="5" class="n"/><text x="467" y="157" text-anchor="middle">RTC + buck</text></g>
+  <g><rect x="604" y="123" width="226" height="58" rx="5" class="clear"/><text x="717" y="157" text-anchor="middle">Área livre da antena</text></g>
+  <g><rect x="100" y="202" width="230" height="58" rx="5" class="n"/><text x="215" y="236" text-anchor="middle">Placa auxiliar e proteção</text></g>
+  <g><rect x="352" y="202" width="230" height="58" rx="5" class="power"/><text x="467" y="236" text-anchor="middle">WAGO +5 V e GND</text></g>
+  <g><rect x="604" y="202" width="226" height="58" rx="5" class="ext"/><text x="717" y="236" text-anchor="middle">P4 / chave / comandos</text></g>
+  <g><rect x="100" y="281" width="730" height="45" rx="5" class="ext"/><text x="465" y="308.5" text-anchor="middle">Corredores de chicotes e passagens inferiores</text></g>
+  <text x="35" y="446" class="small">Preservar área da antena, folga de ferramentas e corredor de retirada.</text>
+</svg>

@@ -1,0 +1,17 @@
+# Barramentos e integridade de sinais
+
+**PROPOSTO — GATE-003.** Engenharia documental. Revisão A. A qualificação física é etapa posterior.
+
+| Interface | Dispositivos e frequência inicial candidata | Níveis, percurso e proteção |
+|---|---|---|
+| SPI compartilhado | TFT e SD, SCK/MOSI/MISO, dois CS, D/C e Reset. SD inicia a ≤400 kHz, SPI de dados sobe após validação; TFT ensaiado separadamente antes de juntar. | Lógica 3,3 V, cabeamento interno curto, retorno adjacente. CS passivos em inativo no boot. Confirmar que slot e TFT liberem MISO quando desmarcados, inclusive durante boot. Se houver buffer sempre ativo, isolar MISO com habilitação correta ou rever adaptação do barramento. |
+| I²C | DS3231 0x68, AHT20 0x38, BH1750 0x23/0x5C, PCA9685 0x40 típico e All Call 0x70 se habilitado, BME280 0x76/0x77. 100 kHz de partida. | Pull-ups globais a 3,3 V, capacitância e resistência total verificadas. Avaliar EEPROM no módulo RTC. Campo curto a caracterizar. Extensão diferencial ou eletrônica local se tiver margem insuficiente. |
+| 1-Wire | DS18B20 P05, modo padrão e alimentação de três vias. | 3,3 V com pull-up de partida 4,7 kΩ e topo em linha com stubs curtos. Verificar subida, tempo e alimentação no ponto distante. |
+| ADC | Solo P01, T1592 e LDR P04. | Atenuação e faixa calibradas, div. resistivo se preciso, RC e proteção de parte exposta compatíveis com corrente de clamp; tempo de assentamento e apagado. |
+| PWM | PCA9685 P03, 400–800 Hz como faixa para teste visual/EMI, frequência de grupo comum; backlight local passivo por padrão. | 3,3 V lógico, estágio de potência externo e corrente qualificada. GPIO de comissão recebe somente controle lógico. |
+| Entradas e saídas digitais | Botões, status, DHT11 P05 e Trigger. | Estado por pull-up/down, debounce, elétrica segura no boot, transceptor bidomínio e retorno dedicado conforme perfil. |
+| Captura | Echo P03 por RMT RX ou recurso de captura temporal equivalente. | Sinal condicionado para 3,3 V, seleção física estável, guard time, resolução e janela ensaiadas; indicação de dado inválido. |
+
+No TFT/backlight, obter ficha do módulo SK3870 e confirmar corrente, nível e alimentação do slot. Usar chave lógica/MOSFET se optar por brilho variável e só após identificar o circuito existente. Priorizar chicote curto e SD acessível com tampa aberta. Usar modo SPI compatível por dispositivo e log de falhas em escrita e reset no piloto. [ST7735 Sitronix](https://cdn-shop.adafruit.com/datasheets/ST7735.pdf) · [SD Association Physical Layer Simplified](https://www.sdcard.org/downloads/pls/)
+
+Exemplo de I²C a 100 kHz. O tempo de subida é aproximadamente 0,8473 × Req × C. Em C = 200 pF e limite de subida de 1 µs, Rmax ≈ 5,90 kΩ. Duas resistências de 4,7 kΩ em paralelo dão 2,35 kΩ, subida estimada de 0,40 µs e cerca de 1,23 mA em VOL = 0,4 V. Para dispositivos garantidos em 3 mA a 0,4 V, Rmin ≈ 967 Ω. Somar fuga, capacitância de módulos e cabos, e cargas paralelas. Confirmar o limite do dispositivo mais fraco e medir o nível na ponta do cabo com sonda de baixa capacitância, inclusive com cada domínio desligado. [NXP UM10204](https://www.nxp.com/docs/en/user-guide/UM10204.pdf) · [Aosong AHT20](https://www.aosong.com/userfiles/files/media/AHT20%20%E8%8B%B1%E6%96%87%E7%89%88%E8%AF%B4%E6%98%8E%E4%B9%A6%20A0%2020201222.pdf) · [Analog Devices DS3231](https://www.analog.com/en/products/ds3231.html) · [NXP PCA9685](https://www.nxp.com/docs/en/data-sheet/PCA9685.pdf) · [Bosch BME280](https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bme280-ds002.pdf)

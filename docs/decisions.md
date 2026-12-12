@@ -417,3 +417,55 @@ Cada ADR registra a data de lançamento no repositório, a fonte de aprovação 
 - **Consequências** — Identificar diâmetros, conectores, tampões, furação e o grau do conjunto por perfil.
 - **Status** — `ACCEPTED` em conceito.
 - **Evidência de aprovação** — Diretriz D12, seção 4 da instrução do gestor de GATE-002D. [Relatório](../outputs/GATE-002D/RELATORIO_PADRONIZACAO_V5.md)
+
+## ADR-033
+
+### Alimentação com domínios separados e eFuse retentiva
+
+- **Data** — 2026-12-11.
+- **Contexto** — Dimensionamento e montagem no GATE-003.
+- **Alternativas consideradas** — Comparar 3509 e Mean Well, fusível/PPTC/MOSFET/eFuse e regulador da DevKit.
+- **Decisão proposta** — P4, fusível de respaldo, chave e eFuse, 221-415 para cada potencial e buck periférico D24V22F3.
+- **Justificativa** — Limitar retorno por USB e sobrecarga de periferia da DevKit.
+- **Consequências** — Qualificar tolerâncias, fonte, SOA, térmica e custo. Preserve ADR-024–028.
+- **Status** — `PROPOSED`.
+- **Evidência** — [Relatório GATE-003](../outputs/GATE-003/RELATORIO_ARQUITETURA_ELETROMECANICA.md). Aceite do piloto pendente.
+
+## ADR-034
+
+### Captura temporal P03 por seleção síncrona e RMT
+
+- **Data** — 2026-12-11.
+- **Contexto** — Dimensionamento e montagem no GATE-003.
+- **Alternativas consideradas** — Comparar direto, multiplexado e captura local diferencial.
+- **Decisão proposta** — Trigger e Echo selecionados com níveis protegidos, OE separado, RMT RX e chicote de oito vias.
+- **Justificativa** — Manter cinco ramais e dois GPIO livres.
+- **Consequências** — Comprovar geometria, atraso, retorno, níveis e falha de ramal. Preserve ADR-030.
+- **Status** — `PROPOSED`.
+- **Evidência** — [Relatório GATE-003](../outputs/GATE-003/RELATORIO_ARQUITETURA_ELETROMECANICA.md). Aceite do piloto pendente.
+
+## ADR-035
+
+### Base removível, suporte elevado de display e retenção dos WAGO
+
+- **Data** — 2026-12-11.
+- **Contexto** — Dimensionamento e montagem no GATE-003.
+- **Alternativas consideradas** — Comparar chapa local, base impressa, montagem em tampa ou nervuras e suporte DIN.
+- **Decisão proposta** — Avaliar Steck S000055, moldura S01 sobre a base e dois WAGO 221-505.
+- **Justificativa** — Facilitar retirada da bandeja e da DevKit e proteger visor e chicotes.
+- **Consequências** — Validar gabarito, resistência, proteção ambiental e térmica. Preserve ADR-022/031/032.
+- **Status** — `PROPOSED`.
+- **Evidência** — [Relatório GATE-003](../outputs/GATE-003/RELATORIO_ARQUITETURA_ELETROMECANICA.md). Aceite do piloto pendente.
+
+## ADR-036
+
+### Estrutura paramétrica para suportes e fabricação interna
+
+- **Data** — 2026-12-11.
+- **Contexto** — Dimensionamento e montagem no GATE-003.
+- **Alternativas consideradas** — Comparar PETG, ABS, ASA, chapa usinada e oferta original.
+- **Decisão proposta** — Usar OpenSCAD ou FreeCAD como propostas de ferramenta, com PETG para protótipos funcionais em temperatura adequada.
+- **Justificativa** — Reproduzir a geometria medida, permitir troca e qualificar os materiais.
+- **Consequências** — Registrar tolerâncias de cupom, lote, orientação e tempo depois de medir. Sem liberação de modelo executivo.
+- **Status** — `PROPOSED`.
+- **Evidência** — [Relatório GATE-003](../outputs/GATE-003/RELATORIO_ARQUITETURA_ELETROMECANICA.md). Aceite do piloto pendente.

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 670" role="img" aria-labelledby="t d">
+<title id="t">Gabarito preliminar de furação GATE-004</title>
+<desc id="d">Desenho conceitual ajustável em editor SVG. Todas as coordenadas representam regiões de estudo sem cotas de fabricação.</desc>
+<style>text{font:16px system-ui,sans-serif;fill:#193850}.head{font:bold 26px system-ui,sans-serif}.zone{fill:#f1f6f8;stroke:#678796;stroke-width:2}.active{fill:#cbe7de;stroke:#266c64;stroke-width:2}.blank{fill:white;stroke:#567583;stroke-width:2;stroke-dasharray:4 4}.guide{stroke:#668597;fill:none;stroke-dasharray:5 4}</style>
+<rect width="1000" height="670" fill="white"/>
+<text x="34" y="44" class="head">Steck 1399780 · regiões de furação propostas</text>
+<text x="35" y="74">NOT_FOR_PRODUCTION · SEM ESCALA · PENDENTE DE MEDIÇÕES FÍSICAS</text>
+<rect x="36" y="100" width="926" height="114" rx="14" class="zone"/>
+<text x="54" y="127">Face lateral · X00, S01 e controles</text>
+<circle cx="200" cy="165" r="19" class="blank"/><text x="229" y="170">X00 Ø a medir</text>
+<rect x="456" y="149" width="54" height="38" class="blank"/><text x="523" y="174">S01 recorte e espessura a conferir</text>
+<text x="54" y="197">LEDs e botões: posição e abertura dependem do SKU. Tampa transparente reservada à visada, sem recorte TFT.</text>
+<rect x="36" y="240" width="926" height="136" rx="14" class="zone"/>
+<text x="54" y="268">Face inferior · cinco posições universais condicionais (exemplo de P04)</text>
+<path d="M123 317H827" class="guide"/>
+<circle cx="155" cy="317" r="20" class="active"/><text x="138" y="354">G1</text><circle cx="315" cy="317" r="20" class="active"/><text x="298" y="354">G2</text><circle cx="475" cy="317" r="20" class="active"/><text x="458" y="354">G3</text><circle cx="635" cy="317" r="20" class="blank"/><text x="618" y="354">G4</text><circle cx="795" cy="317" r="20" class="blank"/><text x="778" y="354">G5</text>
+<rect x="36" y="401" width="926" height="144" rx="14" class="zone"/>
+<text x="54" y="430">Face inferior · furação por perfil (exemplo P03 combinado)</text>
+<path d="M123 480H827" class="guide"/>
+<circle cx="155" cy="480" r="20" class="active"/><text x="138" y="518">X31</text><circle cx="315" cy="480" r="20" class="active"/><text x="298" y="518">X32</text><circle cx="475" cy="480" r="20" class="active"/><text x="458" y="518">X33</text><circle cx="635" cy="480" r="20" class="active"/><text x="618" y="518">X34</text><circle cx="795" cy="480" r="20" class="active"/><text x="778" y="518">X35</text>
+<text x="36" y="580">Círculos claros tracejados: tampões no exemplo universal. P03 com cabos separados exige dez posições próprias.</text>
+<text x="36" y="611">Inserir W útil, espessura, Ø/família, raio e centros XY ao medir. Testar borda, porca, gaxeta e ferramenta.</text>
+<text x="36" y="643">Ancoragens internas: reutilizar torres e registrar posição e furo real. Modelo de furação ainda indisponível.</text>
+</svg>

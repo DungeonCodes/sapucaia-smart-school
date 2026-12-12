@@ -1,0 +1,8 @@
+# 08 · P04 · Estação meteorológica
+
+**GATE-004 · revisão A · CONDICIONAL.** Esquema intermediário por redes e terminais. Operações marcadas BLOCKED na tabela exigem solução antes de executar. [SVG editável](08-P04_METEOROLOGIA.svg) · [Ligações por fio](../wiring/LIGACOES_MASTER.md)
+
+- **X41**: BME280.VCC em PER, GND, SDA, SCL. Strap SDO fixa 0x76 ou 0x77 após ler a serigrafia. Confirmar chip e circuito da placa, VCC/níveis e proteção ventilada/sombreada.
+- **X42**: U41 TPS22918 VIN=3V3_DEV e GND, ON=GPIO21 com PD 47 kΩ, VOUT pino 1 do chicote, GND no pino 2 e AO no pino 3. Avaliar capacitância de CT pela rampa, QOD com ligação por resistor segundo a ficha e 100 nF local antes de escolher carga. R41=15 kΩ série, R42=18 kΩ ao GND, C41=100 nF no nó ADC1 GPIO1. O T1592 só pode ser unido se funcionar em 3,3 V, com corrente e estabilidade qualificadas. Se precisar de 5 V, rever codificação de X42, limitação e retorno com alimentação desligada.
+- **X43**: 3V3_DEV → LDR → R43=3,3 kΩ → nó GPIO2 ADC1. R44=10 kΩ e C42=100 nF para GND. Limite máximo de 2,60 V sob 3,45 V de alimentação e LDR quase curto. Confirmar faixa útil, posicionamento e resposta à luz.
+- Guardar ADC vazio/cheio, ordem e pontos intermediários, unidade, revisão do sensor e instalação. Verificar monotonicidade e comportamento em falha. A escala continua de 0 a 100% entre referências realmente medidas; saturação e erro fora da faixa devem ser estados distintos. Para excitação intermitente, tempos de estabilização e repouso são medidos no sensor real. [Bosch BME280](https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bme280-ds002.pdf) · [TI TPS22918](https://www.ti.com/lit/ds/symlink/tps22918.pdf)

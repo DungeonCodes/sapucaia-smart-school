@@ -11,3 +11,7 @@
 | [Hardware REV1](../hardware/README.md) | Índice da BOM, arquitetura e análises de padronização das centrais. |
 
 Registre cada informação em sua fonte canônica e use links nos documentos que dependem dela.
+
+## GATE-003
+
+[Fontes consultadas](references/FONTES_GATE003.md) · [Arquitetura e interfaces do hardware](../hardware/README.md) · [Relatório de engenharia](../outputs/GATE-003/RELATORIO_ARQUITETURA_ELETROMECANICA.md)

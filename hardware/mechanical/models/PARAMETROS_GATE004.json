@@ -1,0 +1,223 @@
+{
+  "status": "NOT_FOR_PRODUCTION",
+  "revisao": "A",
+  "unidade": "mm, salvo força em N e método de qualificação",
+  "fundamento": "Cotas de fabricação nulas até medição do lote.",
+  "suportes": [
+    {
+      "id": "S01",
+      "parametros": {
+        "comprimento": null,
+        "largura": null,
+        "altura": null,
+        "espessura": null,
+        "distancia_furos": null,
+        "diametro_furos": null,
+        "folgas": null,
+        "altura_espacador": null,
+        "inserto": null,
+        "posicao_conector": null,
+        "pcb_x": null,
+        "pcb_y": null,
+        "pcb_z": null,
+        "area_visivel_x": null,
+        "area_visivel_y": null,
+        "sd_curso": null,
+        "janela_offset_x": null,
+        "janela_offset_y": null,
+        "tampa_aberta_z": null,
+        "tampa_fechada_z": null
+      }
+    },
+    {
+      "id": "S02",
+      "parametros": {
+        "comprimento": null,
+        "largura": null,
+        "altura": null,
+        "espessura": null,
+        "distancia_furos": null,
+        "diametro_furos": null,
+        "folgas": null,
+        "altura_espacador": null,
+        "inserto": null,
+        "posicao_conector": null,
+        "torres_xy": null,
+        "torres_z": null,
+        "parede_z": null,
+        "cantos_raio": null,
+        "zona_retirada": null
+      }
+    },
+    {
+      "id": "S03",
+      "parametros": {
+        "comprimento": null,
+        "largura": null,
+        "altura": null,
+        "espessura": null,
+        "distancia_furos": null,
+        "diametro_furos": null,
+        "folgas": null,
+        "altura_espacador": null,
+        "inserto": null,
+        "posicao_conector": null,
+        "pcb_x": null,
+        "pcb_y": null,
+        "soldas_z": null,
+        "headers_pitch": null,
+        "fileiras_dist": null,
+        "antena_exclusao": null,
+        "usb_clearance": null
+      }
+    },
+    {
+      "id": "S04",
+      "parametros": {
+        "comprimento": null,
+        "largura": null,
+        "altura": null,
+        "espessura": null,
+        "distancia_furos": null,
+        "diametro_furos": null,
+        "folgas": null,
+        "altura_espacador": null,
+        "inserto": null,
+        "posicao_conector": null,
+        "bateria_xy": null,
+        "bateria_curso": null,
+        "pcb_x": null,
+        "pcb_y": null,
+        "pcb_z": null
+      }
+    },
+    {
+      "id": "S05",
+      "parametros": {
+        "comprimento": null,
+        "largura": null,
+        "altura": null,
+        "espessura": null,
+        "distancia_furos": null,
+        "diametro_furos": null,
+        "folgas": null,
+        "altura_espacador": null,
+        "inserto": null,
+        "posicao_conector": null,
+        "altura_terminais": null,
+        "pcb_x": null,
+        "pcb_y": null,
+        "oe_acesso": null
+      }
+    },
+    {
+      "id": "S06",
+      "parametros": {
+        "comprimento": null,
+        "largura": null,
+        "altura": null,
+        "espessura": null,
+        "distancia_furos": null,
+        "diametro_furos": null,
+        "folgas": null,
+        "altura_espacador": null,
+        "inserto": null,
+        "posicao_conector": null,
+        "pcb_x": null,
+        "pcb_y": null,
+        "pcb_z": null,
+        "zona_termica": null
+      }
+    },
+    {
+      "id": "S07",
+      "parametros": {
+        "comprimento": null,
+        "largura": null,
+        "altura": null,
+        "espessura": null,
+        "distancia_furos": null,
+        "diametro_furos": null,
+        "folgas": null,
+        "altura_espacador": null,
+        "inserto": null,
+        "posicao_conector": null,
+        "alavanca_curso": null,
+        "wago_x": null,
+        "wago_y": null,
+        "wago_z": null,
+        "retencao_min_n": null
+      }
+    },
+    {
+      "id": "S08",
+      "parametros": {
+        "comprimento": null,
+        "largura": null,
+        "altura": null,
+        "espessura": null,
+        "distancia_furos": null,
+        "diametro_furos": null,
+        "folgas": null,
+        "altura_espacador": null,
+        "inserto": null,
+        "posicao_conector": null,
+        "capa_diametro": null,
+        "raio_curva": null,
+        "distancia_parafuso": null
+      }
+    },
+    {
+      "id": "S09",
+      "parametros": {
+        "comprimento": null,
+        "largura": null,
+        "altura": null,
+        "espessura": null,
+        "distancia_furos": null,
+        "diametro_furos": null,
+        "folgas": null,
+        "altura_espacador": null,
+        "inserto": null,
+        "posicao_conector": null,
+        "abertura_optica": null,
+        "vazao_ar_referencia": null,
+        "sensor_xy": null,
+        "cabo_saida": null
+      }
+    },
+    {
+      "id": "S10",
+      "parametros": {
+        "comprimento": null,
+        "largura": null,
+        "altura": null,
+        "espessura": null,
+        "distancia_furos": null,
+        "diametro_furos": null,
+        "folgas": null,
+        "altura_espacador": null,
+        "inserto": null,
+        "posicao_conector": null,
+        "modulo_x": null,
+        "modulo_y": null,
+        "modulo_z": null,
+        "isolacao_furos": null,
+        "dissipacao": null
+      }
+    }
+  ],
+  "registro_futuro": [
+    "valor",
+    "unidade",
+    "origem",
+    "incerteza",
+    "lote",
+    "responsavel",
+    "revisao"
+  ],
+  "ferramenta_proposta": [
+    "OpenSCAD para peças parametrizadas",
+    "FreeCAD para conjunto e interferências"
+  ]
+}

@@ -8,3 +8,10 @@ A [BOM de referência](bom/README.md) registra os materiais recuperados do proje
 - [Análises e matriz de cabos](analysis/README.md#padronização-rev1).
 - [Arquitetura e diagramas editáveis](architecture/README.md).
 - [Relatório de padronização](../outputs/GATE-002D/RELATORIO_PADRONIZACAO_V5.md).
+
+## Engenharia elétrica e mecânica · GATE-003
+
+- [Arquitetura elétrica](architecture/ARQUITETURA_ELETRICA_GERAL.md) e [diagramas](architecture/diagrams/README.md).
+- [Engenharia mecânica](mechanical/README.md) e [diagramas](mechanical/diagrams/README.md).
+- [Orçamentos, FMEA e ensaios](analysis/README.md#engenharia-gate-003).
+- [BOM mecânica candidata](bom/BOM_MECANICA_CANDIDATA.md) e [relatório](../outputs/GATE-003/RELATORIO_ARQUITETURA_ELETROMECANICA.md).

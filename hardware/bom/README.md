@@ -22,3 +22,8 @@ As categorias da consolidação agrupam por finalidade. O bloco A de origem reú
 - [Alterações em relação à candidata](CHANGELOG_BOM_V5_REV1.md).
 - [Cotações REV1](COTACOES_V5_REV1.csv) e [cenários A a D](CENARIOS_AQUISICAO_V5_REV1.md).
 - [V5 candidata preservada](BOM_V5_CANDIDATA.md).
+
+## GATE-003
+
+- [BOM mecânica candidata](BOM_MECANICA_CANDIDATA.md) e [CSV](BOM_MECANICA_CANDIDATA.csv).
+- [Alterações candidatas para a executiva](ALTERACOES_CANDIDATAS_GATE003.md).

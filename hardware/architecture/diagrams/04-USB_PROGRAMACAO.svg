@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 328" role="img" aria-labelledby="title desc">
+  <title id="title">USB e programação</title>
+  <desc id="desc">Conceitual, não homologado, pendente de medições físicas. Acesso pela tampa e alternância de fontes.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#37576d"/></marker></defs>
+  <style>text{font:14px system-ui,sans-serif;fill:#18364d}.title{font:bold 24px system-ui,sans-serif}.small{font:13px system-ui,sans-serif}.background{fill:#fcfdfd}.outer{fill:#f1f6f8;stroke:#8caab6;stroke-width:2}.n{fill:#e1f4f1;stroke:#327d71}.power{fill:#fff3d9;stroke:#aa7220}.ext{fill:#e7eff9;stroke:#5c7f9d}.clear{fill:#eef8ff;stroke:#6b95ae}.arrow{fill:none;stroke:#37576d;stroke-width:1.75;marker-end:url(#arrow)}.guide{fill:none;stroke:#8caab6;stroke-dasharray:5 6}</style>
+  <rect width="940" height="328" class="background"/>
+  <text x="35" y="33" class="title">04 · USB e programação</text>
+  <text x="35" y="57" class="small">CONCEITUAL · NÃO HOMOLOGADO · PENDENTE DE MEDIÇÕES FÍSICAS</text>
+  <path class="arrow" d="M281 121 H330"/>
+  <path class="arrow" d="M581 121 H630"/>
+  <path class="arrow" d="M741 146 V169 H130 V191"/>
+  <path class="arrow" d="M281 221 H330"/>
+  <path class="arrow" d="M581 221 H630"/>
+  <g><rect x="36" y="96" width="245" height="50" rx="5" class="power"/><text x="158.5" y="126" text-anchor="middle">Retirar P4 e 12 V</text></g>
+  <g><rect x="336" y="96" width="245" height="50" rx="5" class="n"/><text x="458.5" y="126" text-anchor="middle">Isolar DevKit da base</text></g>
+  <g><rect x="636" y="96" width="245" height="50" rx="5" class="n"/><text x="758.5" y="126" text-anchor="middle">USB de dados</text></g>
+  <g><rect x="36" y="196" width="245" height="50" rx="5" class="power"/><text x="158.5" y="226" text-anchor="middle">DevKit em serviço</text></g>
+  <g><rect x="336" y="196" width="245" height="50" rx="5" class="n"/><text x="458.5" y="226" text-anchor="middle">Retirar USB</text></g>
+  <g><rect x="636" y="196" width="245" height="50" rx="5" class="n"/><text x="758.5" y="226" text-anchor="middle">Remontar sem energia</text></g>
+  <text x="35" y="309" class="small">Acesso pela tampa e alternância de fontes.</text>
+</svg>

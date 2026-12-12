@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 324" role="img" aria-labelledby="title desc">
+<title id="title">02 · ESP32 e expansão</title><desc id="desc">GATE-004. Revisão A condicional, sem liberação de fabricação. Identificação por terminal.</desc>
+<style>text{font:14px system-ui,sans-serif;fill:#203a4f}.heading{font:bold 25px system-ui,sans-serif}.small{font:12px system-ui,sans-serif}.field{font:bold 13px system-ui,sans-serif}.mod,.symbody{fill:#f0f6f6;stroke:#5a8390}.alt{fill:#f5f8fa}.net,.sym{fill:none;stroke:#24465a;stroke-width:2}</style><rect width="1480" height="324" fill="white"/>
+<text x="30" y="37" class="heading">02 · ESP32 e expansão</text><text x="30" y="63" class="field">GATE-004 · REVISÃO A · CONDICIONAL · NOT_FOR_PRODUCTION</text>
+<text x="32" y="102" class="field">Referências e símbolos de identificação · os nós e passivos detalhados estão na folha Markdown</text><path d="M100 161v-26m-14 0h28" class="sym"/><text x="53" y="184" class="small">W01.2</text>
+<path d="M251 150h13m62 0h13" class="sym"/><rect x="264" y="130" width="62" height="40" rx="4" class="symbody"/><text x="248" y="184" class="small">U01 DevKit</text>
+<path d="M446 150h13m62 0h13" class="sym"/><rect x="459" y="130" width="62" height="40" rx="4" class="symbody"/><text x="443" y="184" class="small">EX01 bornes</text>
+<path d="M685 161v-26m-14 0h28" class="sym"/><text x="638" y="184" class="small">J1.1 DEV</text>
+<path d="M880 135v14m-18 0h36m-13 8h26m-8 8h16" class="sym"/><text x="833" y="184" class="small">J1.22 GND</text>
+<text x="31" y="205" class="field">ID / ORIGEM</text><text x="467" y="205" class="field">FUNÇÃO · FIO · TENSÃO · CONECTOR</text><text x="1128" y="205" class="field">DESTINO</text>
+<text x="32" y="243" class="field">L015</text><text x="95" y="242" class="small">U01 · J1.1 (3V3)</text><path d="M407 236H1071" fill="none" stroke="#b95c23" stroke-width="2.4"/><text x="415" y="253" class="small">3V3_DEV · laranja · 3,3 V DEV · borne ou terminal identificado</text><circle cx="407" cy="236" r="3" fill="#b95c23"/><circle cx="1071" cy="236" r="3" fill="#b95c23"/><text x="1084" y="242" class="small">TB02 · 3V3_DEV</text>
+<text x="30" y="305" class="small">Rede por terminais. Valores, orientações, tolerâncias e ligações internas na folha textual correspondente.</text>
+</svg>

@@ -32,3 +32,8 @@ Distinga requisitos de hardware e software, com critérios de aceite e verifica�
 - **Aplicativo.** Inclua usuários, permissões, fluxos, telas, contratos de comunicação, validação, estados de erro e compatibilidade.
 
 A criação de especificações de implementação está fora do escopo dos GATES 000 e 001.
+
+## Especificações de engenharia
+
+- [SPEC-002 · Arquitetura elétrica](SPEC-002-arquitetura-eletrica.md).
+- [SPEC-003 · Arquitetura mecânica](SPEC-003-arquitetura-mecanica.md).

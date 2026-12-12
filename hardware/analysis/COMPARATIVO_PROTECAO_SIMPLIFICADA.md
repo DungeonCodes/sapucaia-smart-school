@@ -1,0 +1,22 @@
+# Proteção simplificada para dez centrais
+
+| Solução | Viabilidade | Queda, falha e manutenção | Evidência comercial |
+|---|---|---|---|
+| A · eFuse em montagem pronta | **Principal**. Buscar módulo/portador montado com TPS259474L ou equivalente documentado e ajustável. TI TPS25947EVM CH4 é referência de bancada, com bornes, ajuste e sem desenho de PCB próprio. | 28 mΩ típ. no CI. Aproximadamente 36 mV e 47 mW em condução a 1,29 A sem contatos. Rearme deliberado, resposta e térmica a medir. | EVM anunciado a **US$ 140** em DigiKey, fora do custo do lote. Módulo compacto exato, preço, garantia e gabarito em aberto. |
+| B · Fusível + MOSFET de inversão | **Contingência**. F01 DC temporizado e P-MOSFET na entrada, em módulo ou adaptar montagem sem placa própria. Complementar com fonte que cumpra proteção e seletividade comprovadas. | DMP3010LK3 em 10,2 mΩ máximos de ficha a VGS=−4,5 V (hipótese 25 °C). ≈13 mV e 17 mW a 1,29 A nesse ponto. Validar gate, queda, derrate e energia. O MOSFET sozinho não limita corrente. | MOSFET em DPAK requer portador/fornecedor. Total em BRL não verificado. |
+| C · Módulo DC comercial genérico | Só qualificar se tiver datasheet/esquema de inversão, limites DC, curva, estado em curto e assistência. | Anúncio de “proteção” não prova polaridade inversa, rearme ou limite a 5 V. | Nenhum SKU alternativo com todos os dados pôde ser selecionado. |
+| D · TPS259474L em circuito personalizado | Possível último recurso com projeto/montagem SMD e qualificação, sem obrigação de PCB no piloto. | Requer layout térmico, capacitores adequados, componentes configurados e proteção da montagem. | CI tem ficha. Custo de placa e montagem não cotado. |
+
+No cenário B, rota +5V_IN → F01 → S01 → D do P-MOSFET e S → W01. Body diode de D (entrada) para S (saída); G vai a GND por 100 kΩ. Limitar |VGS| por zener orientado com cátodo em S, anodo em G, candidato 8,2 V após verificação de energia. Validar orientação e condução a baixa tensão. A solução **só substitui** U00 se carga, passagem, inversão, seletividade, limitações da fonte e fusível comprovarem o mesmo objetivo de segurança. Uma 3509 de especificação incompleta não supre essa prova. F01 candidato Eaton BK/S506-2-R, T 2 A com DC 32 V declarado, mantendo 2,5 A como alternativa condicionada à curva. Fusão é térmica, e a corrente limitada da fonte pode ser baixa demais para abertura rápida.
+
+No EVM canal 4, J19 3–4 é a posição de 2 A, J18 3–4 dá 1,83 ms e J20 3–4 dá 0,2 mV/µs como pontos documentados de partida. UVLO/OVLO originais em 10,83/16,38 V não servem para a montagem de 5 V. O TPS259474L incorpora proteção de entrada reversa e bloqueio de corrente reversa no CI. Confirmar os componentes a montante no portador, inclusive TVS, capacitância polarizada e qualquer derivação que possa conduzir na inversão. A prova de proteção do CI não valida o conjunto EVM. Configuração permanece **BLOCKED** até provar janela e topologia. [Guia TI EVM, tabelas 2-1 e 4-3](https://www.ti.com/lit/ug/slvuc01/slvuc01.pdf) · [Ficha TI Rev. C](https://www.ti.com/lit/ds/symlink/tps25947.pdf) · [EVM no distribuidor](https://www.digikey.com/en/products/detail/texas-instruments/TPS25947EVM/14004335) · [MOSFET DMP3010LK3](https://www.diodes.com/datasheet/download/DMP3010LK3.pdf) · [Eaton BK/S506-2-R](https://www.eaton.com/us/en-us/skuPage.BK%7B%7DS506-2-R.html)
+
+### Regulador periférico
+
+| Modelo | Evidência | Avaliação |
+|---|---|---|
+| Pololu D24V22F3 #2857 | 4–36 V para 3,3 V, 2,6 A típica condicionada, ±4% da saída publicada, proteção integrada, 17,8×17,8×8 mm | Manter candidato comum. Pico 0,460 A; ensaiar 4,60 V real, ripple, temperatura e eficiência. |
+| Pololu D24V10F3 #2830 | 1 A típica, faixa e perda de entrada pela ficha; placa menor | Alternativa se mantiver 3,3 V e margem de partida em 4,60 V com cargas reais. Preço em reais pendente. |
+| Adafruit 4683 MPM3610 | Módulo documentado com 3,3 V / 1,2 A, entrada especificada a partir de 4,5 V | Margem nominal de 0,10 V quando vin=4,60 V, tolerância e queda podem consumi-la. Só após ensaio e preço que justifique. |
+
+Padronizar em dez facilita teste, reposição e manter 3V3_PER no núcleo comum; limitar o buck a alguns perfis exigiria redes de alimentação e inventário distintos. Só efetivar após ensaio e custo aprovado. [Pololu #2857](https://www.pololu.com/product/2857) · [Pololu #2830](https://www.pololu.com/product/2830) · [Adafruit 4683](https://www.adafruit.com/product/4683)

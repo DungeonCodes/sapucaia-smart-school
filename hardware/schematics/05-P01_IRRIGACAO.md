@@ -1,0 +1,11 @@
+# 05 · P01 · Irrigação
+
+**GATE-004 · revisão A · CONDICIONAL.** Esquema intermediário por redes e terminais. Operações marcadas BLOCKED na tabela exigem solução antes de executar. [SVG editável](05-P01_IRRIGACAO.svg) · [Ligações por fio](../wiring/LIGACOES_MASTER.md)
+
+- **Sensor**: X11.1=3V3_DEV, X11.2=GND, X11.3=AO. R11=15 kΩ de AO ao nó ADC1 GPIO1, R12=18 kΩ do nó a GND, C11=100 nF do nó a GND. Faixa até aproximadamente 3,0 V para AO≤5,5 V; aprovar regime estático, proteção contra transiente, faixa do módulo e impedância ADC na amostra. Escalar a leitura por 18/33 antes da calibração seca e úmida. Se o sensor exigir 5 V, atualizar a alimentação de X11 e codificar a interface antes de montar.
+- **Comando**: GPIO21 → R13 2,2 kΩ → Q11 2N3904.B com 47 kΩ para GND. E ao GND; C ao cátodo de U11 LTV-817B pelo X12.2. X12.1 alimenta anodo por R14 270 Ω de 3V3_DEV (≈5–9 mA). Qualificar CTR do lote, temperatura e descarga no reset.
+- **Potência**: fonte fechada PS11 12 V / 2 A → X13 → F11 candidato DC temporizado 1,5 A → S11 corte independente → X14.1 / V11+. X14.2 e V11− → D de Q12 STP55NF06L; S → G12. U11.C no 12V_PROT, U11.E → R15 4,7 kΩ → gate Q12. 47 kΩ e zener de 10 V entre gate e G12, cátodo do zener no gate. G12 segue isolado de GND_DEV. D11 SS54 em paralelo à bobina, cátodo no positivo e anodo em VALV_LOW, próximo à válvula. Validar transiente, corrente e tempo hidráulico com essa supressão.
+- **Cálculo**: a 0,85 A e RDS(on)=20 mΩ, condução Q12 ≈14,5 mW a 25 °C e VGS de 5 V segundo a ficha; reapurar resistência a quente e pulsos. Aos 5 V de gate, o ramo de 47 kΩ demanda ≈0,106 mA; a margem do opto e R15 dependem de CTR e VGS real. Na hipótese 2 A em evento transitório e 20 mΩ, potência instantânea de condução ≈80 mW, sem incluir comutação, indutância ou dissipação da supressão.
+- **Fail-off**: GPIO em baixo, ESP removido ou 5 V ausente apagam U11, o gate descarrega por 47 kΩ e a carga perde comando mesmo com PS11 presente. S11 interrompe o positivo independentemente do driver. Em curto D–S, bobina ou válvula travada, exigir corte independente e intervenção hidráulica manual. Validar abertura segura pelo responsável e usar circuito de teste a seco; a energização com água fica fora deste plano.
+
+[STP55NF06L](https://www.st.com/resource/en/datasheet/CD00002690.pdf) · [Arquitetura P01](../architecture/ARQUITETURA_P01.md)

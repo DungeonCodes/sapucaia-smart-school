@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 530" role="img" aria-labelledby="title desc">
+  <title id="title">Vista explodida</title>
+  <desc id="desc">Conceitual, não homologado, pendente de medições físicas. Ordem de camadas e retirada, com cabos desconectados.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#37576d"/></marker></defs>
+  <style>text{font:14px system-ui,sans-serif;fill:#18364d}.title{font:bold 24px system-ui,sans-serif}.small{font:13px system-ui,sans-serif}.background{fill:#fcfdfd}.outer{fill:#f1f6f8;stroke:#8caab6;stroke-width:2}.n{fill:#e1f4f1;stroke:#327d71}.power{fill:#fff3d9;stroke:#aa7220}.ext{fill:#e7eff9;stroke:#5c7f9d}.clear{fill:#eef8ff;stroke:#6b95ae}.arrow{fill:none;stroke:#37576d;stroke-width:1.75;marker-end:url(#arrow)}.guide{fill:none;stroke:#8caab6;stroke-dasharray:5 6}</style>
+  <rect width="940" height="530" class="background"/>
+  <text x="35" y="33" class="title">15 · Vista explodida</text>
+  <text x="35" y="57" class="small">CONCEITUAL · NÃO HOMOLOGADO · PENDENTE DE MEDIÇÕES FÍSICAS</text>
+  <path class="guide" d="M190 111 V449 M740 111 V449"/>
+  <g><path class="clear" d="M190 109 L272 91 H742 L660 132 H190 Z"/><text x="465" y="118" text-anchor="middle">Tampa transparente e junta</text><path class="arrow" d="M463 134 v19"/></g>
+  <g><path class="n" d="M190 176 L272 158 H742 L660 199 H190 Z"/><text x="465" y="185" text-anchor="middle">Moldura S01 com TFT</text><path class="arrow" d="M463 201 v19"/></g>
+  <g><path class="n" d="M190 242 L272 224 H742 L660 265 H190 Z"/><text x="465" y="251" text-anchor="middle">Expansão, RTC, proteção, buck e WAGO</text><path class="arrow" d="M463 267 v19"/></g>
+  <g><path class="power" d="M190 310 L272 292 H742 L660 333 H190 Z"/><text x="465" y="319" text-anchor="middle">Espaçadores e base removível</text><path class="arrow" d="M463 335 v19"/></g>
+  <g><path class="outer" d="M190 380 L272 362 H742 L660 403 H190 Z"/><text x="465" y="389" text-anchor="middle">Gabinete e ancoragens confirmadas</text><path class="arrow" d="M463 405 v19"/></g>
+  <g><path class="ext" d="M190 448 L272 430 H742 L660 471 H190 Z"/><text x="465" y="457" text-anchor="middle">Entradas de cabos e tampões</text></g>
+  <text x="766" y="183" class="">Chicote removível</text>
+  <text x="765" y="312" class="">Sem cotas físicas</text>
+  <text x="35" y="511" class="small">Ordem de camadas e retirada, com cabos desconectados.</text>
+</svg>

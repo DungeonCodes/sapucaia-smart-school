@@ -614,3 +614,67 @@ Selecionar módulo AHT20 e validar montagem externa e I²C.
 - **Dependências** — Q-009, Q-043 e Q-046.
 - **Status** — `OPEN`.
 - **Decisão relacionada** — [ADR-029](decisions.md#adr-029).
+
+## Dependências de engenharia GATE-003
+
+Q-043 a Q-049 continuam abertas. As propostas a seguir explicitam as dependências do detalhamento e do piloto.
+
+## Q-050
+
+Coordenação de proteção e tensão disponível.
+
+- **Categoria** — Engenharia do piloto.
+- **Motivação** — Fechar configuração após evidência documental e física da revisão real.
+- **Impacto** — Determinar curvas da 3509/alternativa, eFuse, respaldo e ramal, Vmín e partida.
+- **Prioridade** — Alta.
+- **Dependências** — Q-044.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — [ADR-033](decisions.md#adr-033).
+
+## Q-051
+
+Alimentação USB e domínios desligados.
+
+- **Categoria** — Engenharia do piloto.
+- **Motivação** — Fechar configuração após evidência documental e física da revisão real.
+- **Impacto** — Verificar VBUS e corrente por sinais na DevKit/expansão real e no buck.
+- **Prioridade** — Alta.
+- **Dependências** — Q-043, Q-044.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — [ADR-033](decisions.md#adr-033).
+
+## Q-052
+
+Captura e integridade P03.
+
+- **Categoria** — Engenharia do piloto.
+- **Motivação** — Fechar configuração após evidência documental e física da revisão real.
+- **Impacto** — Qualificar revisão dos ultrassônicos, seleção, 22 GPIO, chicote de oito vias, canais RGB e falha isolada.
+- **Prioridade** — Alta.
+- **Dependências** — Q-046 e Q-048.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — [ADR-034](decisions.md#adr-034).
+
+## Q-053
+
+Gabarito e base interna.
+
+- **Categoria** — Engenharia do piloto.
+- **Motivação** — Fechar configuração após evidência documental e física da revisão real.
+- **Impacto** — Confirmar relação 1399780/STX231, ancoragens, espaço útil, S000055, display, WAGO e retiradas.
+- **Prioridade** — Alta.
+- **Dependências** — Q-045 a Q-047.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — [ADR-035](decisions.md#adr-035).
+
+## Q-054
+
+Material, fixadores e fabricação.
+
+- **Categoria** — Engenharia do piloto.
+- **Motivação** — Fechar configuração após evidência documental e física da revisão real.
+- **Impacto** — Confirmar cotas, roscas, força, temperatura, declaração de comportamento ao fogo e custos da configuração física.
+- **Prioridade** — Alta.
+- **Dependências** — Q-045, Q-047 e Q-053.
+- **Status** — `OPEN`.
+- **Decisão relacionada** — [ADR-036](decisions.md#adr-036).
